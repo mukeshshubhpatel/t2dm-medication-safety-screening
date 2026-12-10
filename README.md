@@ -1,5 +1,15 @@
 # T2DM Medication-Safety Screening Tool
 
+## Summary
+
+**The problem:** People with type 2 diabetes often take many medications, and side effects such as low blood sugar, stomach upset or a dry cough are easy to miss between visits. Generic symptom questionnaires ask everyone the same questions, and LLMs used alone can invent drug interactions.
+
+**What this project does:** It builds a short, personalised symptom check-in from each patient's own medication list. The patient answers on a simple portal. The clinician then sees a triaged queue (urgent / review / routine) with each reported symptom linked to the likely medication, plus interaction and hypoglycemia-risk flags. Every safety decision comes from fixed rules and public drug databases. An LLM only writes the explanation.
+
+**Results:** On 22 clinician-written cases, adding the tool's rule-based output raised GPT-4o-mini's ADE accuracy from 0.80 to 0.97 and interaction recall to 1.00. It also eliminated invented drugs in smaller local models.
+
+**Built with:** Python, Streamlit, pandas, SIDER, RxNorm/RxNav, Pinecone RAG, OpenAI / Ollama.
+
 Patient-specific adverse-drug-event (ADE) screening for people with type 2 diabetes and
 polypharmacy. Patients answer a short symptom check-in generated from their own medication
 list; clinicians see a triaged review with linked medications, interactions and risk flags.
