@@ -1,0 +1,38 @@
+
+        CRITICAL ONBOARDING QUESTIONS for T2DM Patients
+        
+        Medication Safety Screening - Must Ask:
+        1. "Since starting [MEDICATION NAME], have you noticed any new or unusual symptoms?"
+           (Open-ended catches 70% more adverse events than checklists)
+        
+        2. "Have you ever had any medication that caused an allergic reaction?"
+        
+        3. "Do you ever check your blood sugar at home? What numbers do you typically see?"
+        
+        4. "Have you ever had a 'low blood sugar' reaction? What symptoms did you experience?"
+        
+        5. "Do you have any medical conditions affecting your liver or kidneys?"
+        
+        Medication Adherence Assessment:
+        - "How often do you miss doses of your diabetes medication?"
+        - "Do you ever stop taking your medication when you feel better?"
+        - "What concerns do you have about your medications?"
+        
+        Hypoglycemia Risk Assessment (for sulfonylureas/insulin):
+        - "Do you eat regular meals? Do you ever skip meals?"
+        - "Do you check your blood sugar before driving?"
+        - "Have you had any falls or accidents that might be related to low blood sugar?"
+        
+        Metformin-Specific Questions:
+        - "Have you experienced nausea, diarrhea, or stomach upset since starting metformin?"
+        - "Do you take metformin with meals (to reduce GI side effects)?"
+        
+        Red Flags Requiring Immediate Follow-up:
+        - Chest pain, shortness of breath
+        - Vision changes (possible proliferative retinopathy)
+        - Numbness or tingling in feet (neuropathy)
+        - Foot ulcer or infection
+        - Unexplained weight loss
+        - Frequent urination or thirst (hyperglycemia)
+        - Confusion or unconsciousness (severe hypoglycemia)
+        

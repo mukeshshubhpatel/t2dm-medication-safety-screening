@@ -1,0 +1,31 @@
+
+        TYPE 2 DIABETES MELLITUS - Diagnostic Criteria (ADA 2024)
+        
+        Diagnosis can be made with ANY of the following:
+        1. HbA1c ≥6.5% (48 mmol/mol)
+        2. Fasting plasma glucose ≥126 mg/dL (7.0 mmol/L)
+        3. 2-hour plasma glucose ≥200 mg/dL (11.1 mmol/L) during OGTT
+        4. Random plasma glucose ≥200 mg/dL (11.1 mmol/L) with classic symptoms
+        
+        Prediabetes (Increased risk for diabetes):
+        - HbA1c 5.7-6.4% (39-47 mmol/mol)
+        - Fasting glucose 100-125 mg/dL (5.6-6.9 mmol/L)
+        - 2-hour OGTT 140-199 mg/dL (7.8-11.0 mmol/L)
+        
+        Screening Recommendations:
+        - All adults beginning at age 35 years
+        - Earlier (any age) if overweight/obese with ≥1 risk factor:
+          * Family history (first-degree relative)
+          * High-risk race/ethnicity
+          * History of CVD or hypertension
+          * HDL <35, triglycerides >250
+          * PCOS or acanthosis nigricans
+          * History of gestational diabetes
+          
+        Initial Evaluation for Newly Diagnosed T2DM:
+        - Confirm diagnosis with repeat testing
+        - Assess glycemic status (HbA1c, CGM if indicated)
+        - Evaluate for complications (retinal exam, foot exam, urine albumin)
+        - Screen for comorbidities (ASCVD, HF, CKD)
+        - Review medication appropriateness
+        

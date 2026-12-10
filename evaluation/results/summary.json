@@ -1,0 +1,150 @@
+{
+  "mode": "cache-only LLM curation (uncached drugs use rule catalog only)",
+  "sider_loaded": true,
+  "rxnav": "not reachable in evaluation environment",
+  "cases": 22,
+  "unique_medications": 53,
+  "medications_with_rule": 14,
+  "medications_without_rule": [
+    "acetaminophen",
+    "alendronate",
+    "amiodarone",
+    "amitriptyline",
+    "apixaban",
+    "calcium",
+    "calcium/vitamin D",
+    "carvedilol",
+    "ciprofloxacin",
+    "clarithromycin",
+    "digoxin",
+    "diphenhydramine",
+    "donepezil",
+    "escitalopram",
+    "furosemide",
+    "ibuprofen",
+    "lorazepam",
+    "losartan",
+    "metoclopramide",
+    "metoprolol",
+    "multivitamin",
+    "nitrofurantoin",
+    "omeprazole",
+    "oxybutynin",
+    "oxycodone",
+    "pantoprazole",
+    "paroxetine",
+    "potassium",
+    "prednisone",
+    "prochlorperazine",
+    "sertraline",
+    "spironolactone",
+    "tamsulosin",
+    "tiotropium",
+    "tramadol",
+    "trimethoprim-sulfamethoxazole",
+    "vitamin D",
+    "warfarin",
+    "zolpidem"
+  ],
+  "ade_representable": 20,
+  "ade_in_candidates": 10,
+  "complaint_covered": 11,
+  "shown_question_matches_ade": 3,
+  "culprit_linked": 10,
+  "sider_evidence_found": 21,
+  "interactions_expected": 15,
+  "interactions_detected": 1,
+  "identical_runs": 22,
+  "modules_median": 19,
+  "modules_range": [
+    0,
+    52
+  ],
+  "unique_questions": 70,
+  "fk_median": 6.0,
+  "fk_at_or_below_6": 37,
+  "fk_at_or_below_8": 55,
+  "questions_naming_drug": 0,
+  "ablation": {
+    "Deployed (urgency list + med count) | all": {
+      "n": 22,
+      "hit@1": 3,
+      "hit@3": 6,
+      "hit@5": 6,
+      "hit@10": 7,
+      "mrr": 0.212
+    },
+    "Deployed (urgency list + med count) | T2DM-related (T+D)": {
+      "n": 6,
+      "hit@1": 2,
+      "hit@3": 2,
+      "hit@5": 2,
+      "hit@10": 3,
+      "mrr": 0.365
+    },
+    "Eq.1 a=0.4 b=0.6, red-flag override | all": {
+      "n": 22,
+      "hit@1": 3,
+      "hit@3": 6,
+      "hit@5": 6,
+      "hit@10": 7,
+      "mrr": 0.21
+    },
+    "Eq.1 a=0.4 b=0.6, red-flag override | T2DM-related (T+D)": {
+      "n": 6,
+      "hit@1": 2,
+      "hit@3": 2,
+      "hit@5": 2,
+      "hit@10": 2,
+      "mrr": 0.35
+    },
+    "Eq.1 a=0.4 b=0.6, no override | all": {
+      "n": 22,
+      "hit@1": 2,
+      "hit@3": 6,
+      "hit@5": 6,
+      "hit@10": 7,
+      "mrr": 0.187
+    },
+    "Eq.1 a=0.4 b=0.6, no override | T2DM-related (T+D)": {
+      "n": 6,
+      "hit@1": 1,
+      "hit@3": 2,
+      "hit@5": 2,
+      "hit@10": 2,
+      "mrr": 0.267
+    },
+    "Severity only | all": {
+      "n": 22,
+      "hit@1": 3,
+      "hit@3": 6,
+      "hit@5": 6,
+      "hit@10": 7,
+      "mrr": 0.212
+    },
+    "Severity only | T2DM-related (T+D)": {
+      "n": 6,
+      "hit@1": 2,
+      "hit@3": 2,
+      "hit@5": 2,
+      "hit@10": 3,
+      "mrr": 0.365
+    },
+    "Association only | all": {
+      "n": 22,
+      "hit@1": 1,
+      "hit@3": 6,
+      "hit@5": 6,
+      "hit@10": 7,
+      "mrr": 0.175
+    },
+    "Association only | T2DM-related (T+D)": {
+      "n": 6,
+      "hit@1": 0,
+      "hit@3": 2,
+      "hit@5": 2,
+      "hit@10": 2,
+      "mrr": 0.185
+    }
+  }
+}

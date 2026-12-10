@@ -1,0 +1,13 @@
+model,arm,cases,runs,ade_accuracy,ade_accuracy_T2DM,culprit_accuracy,urgency_accuracy,interaction_recall,runs_with_invented_drug,cases_identical_across_runs,failed_calls_excluded,parse_failures,mean_seconds
+ollama:qwen2.5:3b,zero_shot,22,66,0.364,0.167,0.818,0.591,0.289,3,16/22,0,0,11.99
+ollama:qwen2.5:3b,engineered,22,66,0.197,0.0,0.848,0.136,0.311,3,17/22,0,0,13.43
+ollama:qwen2.5:3b,tool,22,66,0.712,0.611,0.955,0.848,1.0,0,21/22,0,0,13.65
+openai:gpt-4o-mini,zero_shot,22,66,0.803,0.667,0.985,0.636,0.733,0,20/22,0,0,3.58
+openai:gpt-4o-mini,engineered,22,66,0.773,0.667,0.955,0.758,0.4,0,20/22,0,0,3.79
+openai:gpt-4o-mini,tool,22,66,0.97,1.0,1.0,0.955,1.0,0,21/22,0,0,2.83
+ollama:llama3.2:3b,zero_shot,22,66,0.682,0.5,0.818,0.682,0.2,10,18/22,0,0,16.1
+ollama:llama3.2:3b,engineered,22,66,0.303,0.222,0.803,0.667,0.311,5,10/22,0,0,15.13
+ollama:llama3.2:3b,tool,22,66,0.879,0.611,0.955,0.955,1.0,0,20/22,0,0,13.67
+ollama:gemma3:4b,zero_shot,22,66,0.212,0.0,0.773,0.318,0.244,3,17/22,0,4,46.59
+ollama:gemma3:4b,engineered,22,66,0.136,0.0,0.742,0.545,0.533,0,13/22,0,11,97.13
+ollama:gemma3:4b,tool,22,66,0.955,0.833,1.0,0.955,1.0,0,22/22,0,0,17.16

@@ -1,0 +1,4 @@
+model,arm,cases,runs,ade_accuracy,ade_accuracy_T2DM,culprit_accuracy,urgency_accuracy,interaction_recall,runs_with_invented_drug,cases_identical_across_runs,errors,parse_failures,mean_seconds
+mock:test,zero_shot,22,44,0.045,0.167,0.045,0.864,0.067,44,22/22,0,0,0.0
+mock:test,engineered,22,44,0.045,0.167,0.045,0.864,0.067,44,22/22,0,0,0.0
+mock:test,tool,22,44,0.818,0.5,0.909,0.864,1.0,0,22/22,0,0,0.0

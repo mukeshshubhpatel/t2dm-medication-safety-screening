@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Angioedema",
+    "tier": "serious",
+    "question": "Have you noticed any swelling in your face, lips, or throat?"
+  },
+  {
+    "term": "Dizziness",
+    "tier": "routine",
+    "question": "Have you felt dizzy or lightheaded recently?"
+  },
+  {
+    "term": "Cough",
+    "tier": "routine",
+    "question": "Have you had a persistent cough?"
+  },
+  {
+    "term": "Chest pain",
+    "tier": "serious",
+    "question": "Have you experienced any pain or discomfort in your chest?"
+  },
+  {
+    "term": "Dyspnoea",
+    "tier": "serious",
+    "question": "Have you had trouble breathing or shortness of breath?"
+  },
+  {
+    "term": "Fatigue",
+    "tier": "routine",
+    "question": "Have you been feeling unusually tired or weak?"
+  },
+  {
+    "term": "Anuria",
+    "tier": "serious",
+    "question": "Have you noticed that you are not urinating at all?"
+  },
+  {
+    "term": "Arrhythmia",
+    "tier": "serious",
+    "question": "Have you felt your heart beating irregularly or too fast?"
+  },
+  {
+    "term": "Decreased appetite",
+    "tier": "routine",
+    "question": "Have you noticed a decrease in your appetite?"
+  },
+  {
+    "term": "Gastrointestinal pain",
+    "tier": "routine",
+    "question": "Have you had any stomach or abdominal pain?"
+  }
+]

@@ -1,0 +1,243 @@
+{
+  "main_H0": {
+    "candidate recall (ADE in S)": "22/22",
+    "ADE in survey Q": "16/22",
+    "  T2DM-related (T+D)": "2/6",
+    "Hit@1": "8/22",
+    "Hit@3": "13/22",
+    "Hit@6": "16/22",
+    "MRR": 0.517,
+    "red-flag retention": "82/82",
+    "|S| median (range)": "16.5 (5-34)",
+    "|Q| median (range)": "6.0 (5-9)",
+    "surveys longer than K": 2,
+    "burden reduction 1-|Q|/|S| (median)": 0.64
+  },
+  "main_H1": {
+    "candidate recall (ADE in S)": "22/22",
+    "ADE in survey Q": "17/22",
+    "  T2DM-related (T+D)": "3/6",
+    "Hit@1": "9/22",
+    "Hit@3": "15/22",
+    "Hit@6": "17/22",
+    "MRR": 0.582,
+    "red-flag retention": "82/82",
+    "|S| median (range)": "16.5 (5-34)",
+    "|Q| median (range)": "6.0 (5-9)",
+    "surveys longer than K": 2,
+    "burden reduction 1-|Q|/|S| (median)": 0.64
+  },
+  "reproducible_surveys": "22/22",
+  "ablation": {
+    "Paper weights (0.35, 0.35, 0.15, 0.15)": {
+      "H0": {
+        "ADE in Q": "16/22",
+        "MRR": 0.517,
+        "median |Q|": 6.0
+      },
+      "H1": {
+        "ADE in Q": "17/22",
+        "MRR": 0.582,
+        "median |Q|": 6.0
+      }
+    },
+    "without A (association)": {
+      "H0": {
+        "ADE in Q": "15/22",
+        "MRR": 0.44,
+        "median |Q|": 6.0
+      },
+      "H1": {
+        "ADE in Q": "19/22",
+        "MRR": 0.589,
+        "median |Q|": 6.0
+      }
+    },
+    "without V (severity)": {
+      "H0": {
+        "ADE in Q": "15/22",
+        "MRR": 0.493,
+        "median |Q|": 6.0
+      },
+      "H1": {
+        "ADE in Q": "17/22",
+        "MRR": 0.57,
+        "median |Q|": 6.0
+      }
+    },
+    "without F (frequency + reports)": {
+      "H0": {
+        "ADE in Q": "17/22",
+        "MRR": 0.528,
+        "median |Q|": 6.0
+      },
+      "H1": {
+        "ADE in Q": "17/22",
+        "MRR": 0.528,
+        "median |Q|": 6.0
+      }
+    },
+    "without C (patient relevance)": {
+      "H0": {
+        "ADE in Q": "16/22",
+        "MRR": 0.511,
+        "median |Q|": 6.0
+      },
+      "H1": {
+        "ADE in Q": "17/22",
+        "MRR": 0.592,
+        "median |Q|": 6.0
+      }
+    },
+    "equal weights (0.25 each)": {
+      "H0": {
+        "ADE in Q": "15/22",
+        "MRR": 0.491,
+        "median |Q|": 6.0
+      },
+      "H1": {
+        "ADE in Q": "18/22",
+        "MRR": 0.598,
+        "median |Q|": 6.0
+      }
+    },
+    "no red-flag bypass": {
+      "H0": {
+        "ADE in Q": "17/22",
+        "MRR": 0.591,
+        "median |Q|": 6.0
+      },
+      "H1": {
+        "ADE in Q": "19/22",
+        "MRR": 0.669,
+        "median |Q|": 6.0
+      }
+    },
+    "red-flag bypass, cap at K (drop extra red flags)": {
+      "H0": {
+        "ADE in Q": "16/22",
+        "MRR": 0.517,
+        "median |Q|": 6.0
+      },
+      "H1": {
+        "ADE in Q": "17/22",
+        "MRR": 0.582,
+        "median |Q|": 6.0
+      }
+    }
+  },
+  "weight_sensitivity": {
+    "H0": {
+      "weight vectors tested": 286,
+      "MRR min / median / max": [
+        0.344,
+        0.478,
+        0.528
+      ],
+      "ADE in Q min / max": [
+        13,
+        17
+      ],
+      "paper weights MRR": 0.517,
+      "paper weights percentile": 93,
+      "best weights (alpha,beta,theta,delta)": [
+        0.5,
+        0.4,
+        0.0,
+        0.1
+      ],
+      "best MRR": 0.528,
+      "vectors within 0.02 MRR of best": 49
+    },
+    "H1": {
+      "weight vectors tested": 286,
+      "MRR min / median / max": [
+        0.354,
+        0.58,
+        0.639
+      ],
+      "ADE in Q min / max": [
+        14,
+        20
+      ],
+      "paper weights MRR": 0.582,
+      "paper weights percentile": 52,
+      "best weights (alpha,beta,theta,delta)": [
+        0.2,
+        0.3,
+        0.4,
+        0.1
+      ],
+      "best MRR": 0.639,
+      "vectors within 0.02 MRR of best": 49
+    }
+  },
+  "K_sweep": {
+    "3": {
+      "H0": {
+        "ADE in Q": 14,
+        "MRR": 0.517,
+        "median |Q|": 3.5
+      },
+      "H1": {
+        "ADE in Q": 15,
+        "MRR": 0.582,
+        "median |Q|": 3.5
+      }
+    },
+    "4": {
+      "H0": {
+        "ADE in Q": 15,
+        "MRR": 0.517,
+        "median |Q|": 4.0
+      },
+      "H1": {
+        "ADE in Q": 16,
+        "MRR": 0.582,
+        "median |Q|": 4.0
+      }
+    },
+    "6": {
+      "H0": {
+        "ADE in Q": 16,
+        "MRR": 0.517,
+        "median |Q|": 6.0
+      },
+      "H1": {
+        "ADE in Q": 17,
+        "MRR": 0.582,
+        "median |Q|": 6.0
+      }
+    },
+    "8": {
+      "H0": {
+        "ADE in Q": 17,
+        "MRR": 0.517,
+        "median |Q|": 8.0
+      },
+      "H1": {
+        "ADE in Q": 19,
+        "MRR": 0.582,
+        "median |Q|": 8.0
+      }
+    },
+    "10": {
+      "H0": {
+        "ADE in Q": 19,
+        "MRR": 0.517,
+        "median |Q|": 10.0
+      },
+      "H1": {
+        "ADE in Q": 20,
+        "MRR": 0.582,
+        "median |Q|": 10.0
+      }
+    }
+  },
+  "question_wording": {
+    "unique questions used": 36,
+    "FK grade median": 7.2,
+    "at or below grade 8": "24/36",
+    "questions naming a drug": 2
+  }
+}

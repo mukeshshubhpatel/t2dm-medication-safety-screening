@@ -1,0 +1,32 @@
+
+        METFORMIN - Adverse Drug Reactions and Safety Information
+        
+        Common Adverse Reactions (incidence >5%):
+        - Gastrointestinal: Nausea, vomiting, diarrhea, abdominal pain, loss of appetite
+        - Onset often occurs within first 2-4 weeks of therapy
+        - Up to 20% of patients experience GI intolerance initially
+        - Extended-release formulation may improve tolerability
+        
+        Serious Adverse Reactions:
+        - Lactic acidosis (rare but fatal in 50% of cases)
+        - Risk factors: renal impairment (eGFR <30), hepatic disease, sepsis, dehydration, age >80
+        - Symptoms of lactic acidosis: malaise, myalgias, respiratory distress, abdominal pain, hypothermia
+        
+        Contraindications:
+        - eGFR <30 mL/minute/1.73m²
+        - Metabolic acidosis (diabetic ketoacidosis)
+        - Severe hepatic impairment
+        - Acute conditions that increase risk of lactic acidosis
+        
+        Drug Interactions:
+        - Contrast dye: Discontinue metformin 48 hours before and after iodinated contrast
+        - Cimetidine: May increase metformin levels
+        - Diuretics: May increase risk of lactic acidosis
+        - Topiramate: May increase metformin levels
+        
+        Clinical Pearls:
+        - Titrate dose slowly to minimize GI side effects
+        - Take with meals to reduce GI symptoms
+        - Monitor renal function annually (or more frequently if risk factors)
+        - Vitamin B12 deficiency can occur with long-term use (>5 years)
+        

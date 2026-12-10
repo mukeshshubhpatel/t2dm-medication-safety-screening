@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Abdominal pain",
+    "tier": "routine",
+    "question": "Have you had any stomach pain?"
+  },
+  {
+    "term": "Dizziness",
+    "tier": "routine",
+    "question": "Have you felt dizzy or lightheaded?"
+  },
+  {
+    "term": "Fatigue",
+    "tier": "routine",
+    "question": "Have you felt unusually tired or weak?"
+  },
+  {
+    "term": "Swelling",
+    "tier": "routine",
+    "question": "Have you noticed any swelling in your legs or feet?"
+  },
+  {
+    "term": "Chest pain",
+    "tier": "serious",
+    "question": "Have you had any pain or discomfort in your chest?"
+  },
+  {
+    "term": "Arrhythmia",
+    "tier": "serious",
+    "question": "Have you felt your heart beating irregularly or too fast?"
+  },
+  {
+    "term": "Angioedema",
+    "tier": "serious",
+    "question": "Have you noticed any swelling in your face, lips, or throat?"
+  },
+  {
+    "term": "Dyspnoea",
+    "tier": "serious",
+    "question": "Have you had trouble breathing or shortness of breath?"
+  },
+  {
+    "term": "Gingival hyperplasia",
+    "tier": "routine",
+    "question": "Have you noticed any swelling or growth in your gums?"
+  },
+  {
+    "term": "Headache",
+    "tier": "routine",
+    "question": "Have you had any headaches?"
+  }
+]

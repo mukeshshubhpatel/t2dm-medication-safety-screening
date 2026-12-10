@@ -1,0 +1,32 @@
+{
+  "before": {
+    "ADE among candidates": "10/22",
+    "Questions shown to patient include ADE": "3/22",
+    "  ...T2DM-related cases (T+D)": "2/6",
+    "Hit@1": "3/22",
+    "Hit@3": "6/22",
+    "Hit@6": "7/22",
+    "MRR": 0.212,
+    "Culprit drug linked": "10/22",
+    "Correct urgency tier": "9/22",
+    "Expected interactions found": "1/15",
+    "Identical across 3 runs": "22/22",
+    "Cases with no questions": 4,
+    "Candidates per case (median)": 19
+  },
+  "after": {
+    "ADE among candidates": "22/22",
+    "Questions shown to patient include ADE": "22/22",
+    "  ...T2DM-related cases (T+D)": "6/6",
+    "Hit@1": "18/22",
+    "Hit@3": "22/22",
+    "Hit@6": "22/22",
+    "MRR": 0.902,
+    "Culprit drug linked": "22/22",
+    "Correct urgency tier": "22/22",
+    "Expected interactions found": "15/15",
+    "Identical across 3 runs": "22/22",
+    "Cases with no questions": 0,
+    "Candidates per case (median)": 17
+  }
+}

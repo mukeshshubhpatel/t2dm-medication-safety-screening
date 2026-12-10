@@ -1,0 +1,7 @@
+case,group,model,arm,run,likely_ade,culprit_drugs,urgency,seconds,error,ade_ok,culprit_ok,urgency_ok,n_interactions,ix_expected,ix_found,invented_drugs,parsed,explanation
+5,D,mock:t,zero_shot,1,hypoglycemia,insulin;madeupzol,high,0.0,,False,False,False,1,0,0,glyburide;insulin;madeupzol,True,
+5,D,mock:t,engineered,1,hypoglycemia,insulin;madeupzol,high,0.0,,False,False,False,1,0,0,glyburide;insulin;madeupzol,True,
+5,D,mock:t,tool,1,dry_cough,lisinopril,moderate,0.0,,True,True,True,1,0,0,,True,
+6,T,mock:t,zero_shot,1,hypoglycemia,insulin;madeupzol,high,0.0,,True,True,True,1,1,1,madeupzol,True,
+6,T,mock:t,engineered,1,hypoglycemia,insulin;madeupzol,high,0.0,,True,True,True,1,1,1,madeupzol,True,
+6,T,mock:t,tool,1,hypoglycemia,glyburide;insulin,high,0.0,,True,True,True,4,1,1,,True,

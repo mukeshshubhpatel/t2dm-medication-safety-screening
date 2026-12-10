@@ -1,0 +1,46 @@
+# Secrets - never commit
+.env
+*.env
+.env.*
+!.env.example
+*.env.txt
+secrets.toml
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Logs and runtime output
+*.log
+logs/
+
+# OS / editor / temp
+.DS_Store
+Thumbs.db
+.vscode/
+~$*
+*.crdownload
+
+# Project-specific
+_backup_*/
+documents.bak/
+Patient response/
+patient_responses_*.json
+ade_survey_*.json
+*_err.txt
+*_log.txt
+README_old.md
+sider/*.tsv
+evaluation/*_backup.py
+evaluation/*_before_*.py
+evaluation/results/**/_failed_*/
+sider/*.gz
+documents.bak

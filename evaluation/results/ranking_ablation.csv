@@ -1,0 +1,11 @@
+config,subset,n,hit@1,hit@3,hit@5,hit@10,mrr
+Deployed (urgency list + med count),all,22,3,6,6,7,0.212
+Deployed (urgency list + med count),T2DM-related (T+D),6,2,2,2,3,0.365
+"Eq.1 a=0.4 b=0.6, red-flag override",all,22,3,6,6,7,0.21
+"Eq.1 a=0.4 b=0.6, red-flag override",T2DM-related (T+D),6,2,2,2,2,0.35
+"Eq.1 a=0.4 b=0.6, no override",all,22,2,6,6,7,0.187
+"Eq.1 a=0.4 b=0.6, no override",T2DM-related (T+D),6,1,2,2,2,0.267
+Severity only,all,22,3,6,6,7,0.212
+Severity only,T2DM-related (T+D),6,2,2,2,3,0.365
+Association only,all,22,1,6,6,7,0.175
+Association only,T2DM-related (T+D),6,0,2,2,2,0.185
