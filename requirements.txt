@@ -1,0 +1,8 @@
+streamlit
+pandas
+openpyxl
+plotly
+python-dotenv
+requests
+openai
+pinecone

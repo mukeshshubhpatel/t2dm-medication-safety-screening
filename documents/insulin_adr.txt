@@ -1,0 +1,31 @@
+
+        INSULIN - Adverse Drug Reactions and Safety Information
+        
+        Common Adverse Reactions:
+        - Hypoglycemia (most common, frequency depends on regimen intensity)
+        - Injection site reactions (erythema, swelling, pruritus - 2-5%)
+        - Lipohypertrophy (from repeated injection at same site)
+        - Weight gain (2-4 kg in first year)
+        
+        Hypoglycemia Classification:
+        - Level 1 (mild): glucose 54-70 mg/dL, autonomic symptoms
+        - Level 2 (clinically significant): glucose <54 mg/dL
+        - Level 3 (severe): altered mental/physical status requiring assistance
+        
+        Insulin-Specific Risks:
+        - Nocturnal hypoglycemia (often asymptomatic)
+        - Dawn phenomenon (morning hyperglycemia)
+        - Somogyi effect (rebound hyperglycemia after nocturnal hypoglycemia)
+        
+        Key Safety Points:
+        - Basal insulin (glargine, detemir, degludec) - lower hypoglycemia risk
+        - Prandial insulin - higher hypoglycemia risk, especially if meal skipped
+        - Mixing insulins requires proper technique
+        - Never use expired insulin or insulin that has been frozen
+        
+        Patient Education Priorities:
+        - Proper injection technique and site rotation
+        - Sick day management (never stop insulin during illness)
+        - Hypoglycemia treatment (15g rapid-acting carbohydrate, recheck in 15 minutes)
+        - When to call provider (glucose >400, severe hypoglycemia, DKA symptoms)
+        

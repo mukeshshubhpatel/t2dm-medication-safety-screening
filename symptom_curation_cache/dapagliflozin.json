@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Dehydration",
+    "tier": "serious",
+    "question": "Have you felt very thirsty or had a dry mouth lately?"
+  },
+  {
+    "term": "Dizziness",
+    "tier": "routine",
+    "question": "Have you felt dizzy or lightheaded recently?"
+  },
+  {
+    "term": "Hypoglycaemia",
+    "tier": "serious",
+    "question": "Have you felt shaky, weak, or confused?"
+  },
+  {
+    "term": "Urinary tract infection",
+    "tier": "serious",
+    "question": "Have you had pain or burning when you urinate?"
+  },
+  {
+    "term": "Polyuria",
+    "tier": "routine",
+    "question": "Have you noticed that you are urinating more than usual?"
+  },
+  {
+    "term": "Nausea",
+    "tier": "routine",
+    "question": "Have you felt sick to your stomach or had the urge to vomit?"
+  },
+  {
+    "term": "Rash",
+    "tier": "routine",
+    "question": "Have you developed any new rashes or skin changes?"
+  },
+  {
+    "term": "Thirst",
+    "tier": "routine",
+    "question": "Have you been feeling more thirsty than normal?"
+  },
+  {
+    "term": "Back pain",
+    "tier": "routine",
+    "question": "Have you been experiencing any back pain?"
+  },
+  {
+    "term": "Dysuria",
+    "tier": "serious",
+    "question": "Have you had any pain or discomfort when urinating?"
+  }
+]

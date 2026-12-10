@@ -1,0 +1,50 @@
+[
+  {
+    "model": "mock:t",
+    "arm": "zero_shot",
+    "cases": 2,
+    "runs": 2,
+    "ade_accuracy": 0.5,
+    "ade_accuracy_T2DM": 0.5,
+    "culprit_accuracy": 0.5,
+    "urgency_accuracy": 0.5,
+    "interaction_recall": 1.0,
+    "runs_with_invented_drug": 2,
+    "cases_identical_across_runs": "2/2",
+    "errors": 0,
+    "parse_failures": 0,
+    "mean_seconds": 0.0
+  },
+  {
+    "model": "mock:t",
+    "arm": "engineered",
+    "cases": 2,
+    "runs": 2,
+    "ade_accuracy": 0.5,
+    "ade_accuracy_T2DM": 0.5,
+    "culprit_accuracy": 0.5,
+    "urgency_accuracy": 0.5,
+    "interaction_recall": 1.0,
+    "runs_with_invented_drug": 2,
+    "cases_identical_across_runs": "2/2",
+    "errors": 0,
+    "parse_failures": 0,
+    "mean_seconds": 0.0
+  },
+  {
+    "model": "mock:t",
+    "arm": "tool",
+    "cases": 2,
+    "runs": 2,
+    "ade_accuracy": 1.0,
+    "ade_accuracy_T2DM": 1.0,
+    "culprit_accuracy": 1.0,
+    "urgency_accuracy": 1.0,
+    "interaction_recall": 1.0,
+    "runs_with_invented_drug": 0,
+    "cases_identical_across_runs": "2/2",
+    "errors": 0,
+    "parse_failures": 0,
+    "mean_seconds": 0.0
+  }
+]

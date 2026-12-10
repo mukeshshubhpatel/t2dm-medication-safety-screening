@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Hypoglycaemia",
+    "tier": "serious",
+    "question": "Have you felt shaky, dizzy, or very hungry recently?"
+  },
+  {
+    "term": "Diabetic ketoacidosis",
+    "tier": "serious",
+    "question": "Have you had a fruity smell on your breath or felt very sick?"
+  },
+  {
+    "term": "Anaphylactic shock",
+    "tier": "serious",
+    "question": "Have you had trouble breathing or swelling in your face or throat?"
+  },
+  {
+    "term": "Angioedema",
+    "tier": "serious",
+    "question": "Have you noticed swelling in your lips, tongue, or face?"
+  },
+  {
+    "term": "Hypoglycaemic coma",
+    "tier": "serious",
+    "question": "Have you felt confused or lost consciousness?"
+  },
+  {
+    "term": "Myocardial infarction",
+    "tier": "serious",
+    "question": "Have you had severe chest pain or pressure that lasted more than a few minutes?"
+  },
+  {
+    "term": "Fatigue",
+    "tier": "routine",
+    "question": "Have you been feeling more tired than usual?"
+  },
+  {
+    "term": "Headache",
+    "tier": "routine",
+    "question": "Have you had frequent headaches lately?"
+  },
+  {
+    "term": "Nausea",
+    "tier": "routine",
+    "question": "Have you felt sick to your stomach or like you might throw up?"
+  },
+  {
+    "term": "Dizziness",
+    "tier": "routine",
+    "question": "Have you felt lightheaded or unsteady?"
+  }
+]

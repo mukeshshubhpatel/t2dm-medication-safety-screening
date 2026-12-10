@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Hypoglycaemia",
+    "tier": "serious",
+    "question": "Have you felt shaky, dizzy, or confused recently?"
+  },
+  {
+    "term": "Anaphylactic shock",
+    "tier": "serious",
+    "question": "Have you had any trouble breathing or swelling in your face or throat?"
+  },
+  {
+    "term": "Angioedema",
+    "tier": "serious",
+    "question": "Have you noticed any swelling in your lips, tongue, or face?"
+  },
+  {
+    "term": "Diabetic retinopathy",
+    "tier": "serious",
+    "question": "Have you experienced any changes in your vision?"
+  },
+  {
+    "term": "Lipodystrophy",
+    "tier": "routine",
+    "question": "Have you noticed any unusual changes in the way your body stores fat?"
+  },
+  {
+    "term": "Oedema",
+    "tier": "routine",
+    "question": "Have you noticed any swelling in your legs or feet?"
+  },
+  {
+    "term": "Infection",
+    "tier": "routine",
+    "question": "Have you had any signs of infection, like fever or redness?"
+  },
+  {
+    "term": "Depression",
+    "tier": "routine",
+    "question": "Have you felt sad or down most of the time lately?"
+  },
+  {
+    "term": "Headache",
+    "tier": "routine",
+    "question": "Have you had frequent headaches recently?"
+  },
+  {
+    "term": "Pain",
+    "tier": "routine",
+    "question": "Have you been experiencing any pain that bothers you?"
+  }
+]

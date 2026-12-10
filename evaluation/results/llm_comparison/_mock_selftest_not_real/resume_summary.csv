@@ -1,0 +1,4 @@
+model,arm,cases,runs,ade_accuracy,ade_accuracy_T2DM,culprit_accuracy,urgency_accuracy,interaction_recall,runs_with_invented_drug,cases_identical_across_runs,errors,parse_failures,mean_seconds
+mock:t,zero_shot,2,2,0.5,0.5,0.5,0.5,1.0,2,2/2,0,0,0.0
+mock:t,engineered,2,2,0.5,0.5,0.5,0.5,1.0,2,2/2,0,0,0.0
+mock:t,tool,2,2,1.0,1.0,1.0,1.0,1.0,0,2/2,0,0,0.0

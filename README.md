@@ -1,0 +1,136 @@
+# T2DM Medication-Safety Screening Tool
+
+Patient-specific adverse-drug-event (ADE) screening for people with type 2 diabetes and
+polypharmacy. Patients answer a short symptom check-in generated from their own medication
+list; clinicians see a triaged review with linked medications, interactions and risk flags.
+
+> Research prototype. A screening aid for clinician review, not a diagnostic or validated
+> risk-prediction tool.
+
+## Quick start (Windows)
+
+1. `pip install -r requirements.txt`
+2. Copy `.env.example` to `.env` and fill in keys (only needed for RAG and LLM comparison).
+3. Double-click **`START_APPS.bat`**. It opens:
+
+| App | File | URL | Who uses it |
+| --- | --- | --- | --- |
+| Symptom check-in | `Patient_survey_Sept26.py` | http://localhost:8505 | Patient |
+| Patient portal | `Patient_portal_Sept26.py` | http://localhost:8503 | Patient |
+| Clinical portal | `Clinical_portal_Sept26.py` | http://localhost:8504 | Clinician |
+
+4. Double-click **`RUN_TESTS.bat`** to run the unit tests and both evaluations.
+
+## How it works
+
+```
+EHR (EHR_Diabetic_Patients_MultiMed.xlsx)
+   │  medications, age, conditions (from clinical notes)
+   ▼
+ade_utils.py ── drug-class rule table (46 classes) + SIDER side-effect data
+   ▼
+survey_engine.py ── candidate symptoms S, merged across drugs
+   │                Algorithm 1 scoring  P = αA + βV + θF + δC
+   │                patient's concern first → red flags → by priority, top K = 6
+   ▼
+Patient_survey_Sept26.py ── patient answers → ade_survey_<ID>_<time>.json
+   ▼
+Clinical_portal_Sept26.py
+   ├─ Check-in Review: triage queue (URGENT / REVIEW / ROUTINE), answers,
+   │   medications linked to reported symptoms, downloadable note
+   ├─ Medications: side effects + safety panel
+   └─ RAG Analysis: retrieved evidence + cited LLM summary (Pinecone + Ollama/OpenAI)
+
+clinical_logic.py ── interactions (20 rules), anticholinergic burden (ACB),
+                     sedative load, prescribing cascades, hypoglycemia risk
+```
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| `ade_utils.py` | Drug-class ADE rules, SIDER loader and lookup |
+| `survey_engine.py` | Symptom catalog, complaint matching, Algorithm 1, survey selection |
+| `clinical_logic.py` | Interactions, ACB, sedative load, cascades, hypoglycemia risk (pure, tested) |
+| `survey_review.py` | Loads and triages submitted check-ins (pure, tested) |
+| `clinical_review_ui.py` | Streamlit views for the clinical portal |
+| `med_card.py`, `healthcare_ui.py` | Shared EHR lookup, cards and styling |
+| `rag_engine_impl.py` (`rag_engine.py`) | RAG engine |
+| `symptom_curation.py` | Optional LLM symptom curation (off by default) |
+| `tests/` | Unit tests: `python -m unittest discover -s tests` |
+| `evaluation/` | 22-vignette evaluation, Algorithm 1 analysis, LLM comparison |
+
+Older apps from the first prototype (`5_patient_interface.py`, `6_Clinical_dashboard.py`,
+`7_patient_portal.py`) still run but are superseded by the three apps above.
+`6_Clinical_dashboard.py` now takes its rules from `ade_utils.py` and `clinical_logic.py`.
+The knowledge-base pipeline is `1_download_documents.py` → `2_process_documents.py` →
+`3_create_embeddings.py`.
+
+## Configuration
+
+| Setting | Where | Default |
+| --- | --- | --- |
+| Survey length K | `SURVEY_LENGTH` in `Patient_survey_Sept26.py` | 6 |
+| Equation 1 weights | `EQ1_WEIGHTS` / `PAPER_WEIGHTS` in `survey_engine.py` | (0.25, 0.35, 0.10, 0.30) / (0.35, 0.35, 0.15, 0.15) |
+| LLM symptom selection | `USE_LLM_SYMPTOM_SELECTION` in `survey_engine.py` | off |
+| RAG provider | `LLM_PROVIDER`, `EMBEDDING_PROVIDER` in `.env` | ollama / pinecone |
+
+## Evaluation
+
+| Script | What it does |
+| --- | --- |
+| `evaluation/run_before_after.py` | Original vs current code on the 22 clinician vignettes |
+| `evaluation/evaluate_algorithm1.py` | Algorithm 1 as published: ablation, weight sensitivity, K |
+| `evaluation/compare_llms.py` (`RUN_LLM_COMPARISON.bat`) | Tool vs GPT / Gemini / Claude (needs API keys and credit) |
+
+The rules were refined on the same 22 vignettes, so these are development-set results.
+Use new, held-out vignettes for reported accuracy.
+
+## Key results (development set, 22 clinician vignettes × 3 runs)
+
+Each LLM was tested three ways: alone (zero-shot), with an engineered prompt, and as the
+writer for this tool's deterministic safety output ("tool" arm).
+
+| Model | Arm | ADE accuracy | Interaction recall | Runs with an invented drug |
+| --- | --- | --- | --- | --- |
+| GPT-4o-mini | zero-shot | 0.80 | 0.73 | 0 |
+| GPT-4o-mini | **tool** | **0.97** | **1.00** | 0 |
+| Llama 3.2 3B | zero-shot | 0.68 | 0.20 | 10 |
+| Llama 3.2 3B | **tool** | **0.88** | **1.00** | 0 |
+| Qwen 2.5 3B | zero-shot | 0.36 | 0.29 | 3 |
+| Qwen 2.5 3B | **tool** | **0.71** | **1.00** | 0 |
+
+Full table: `evaluation/results/llm_comparison/summary.csv`. These are development-set
+numbers (rules were refined on the same vignettes), so treat them as indicative.
+
+**Design principle:** safety-critical values (ADE severity, drug–drug interactions,
+hypoglycemia risk) come from fixed rules and public drug databases (SIDER, RxNorm, RxClass,
+RxNav). The LLM only explains results that are already computed, so it cannot invent an
+interaction or miss a serious side effect.
+
+## Setup notes
+
+- **SIDER data** is not included in this repository (large files, CC BY-NC-SA licence).
+  Download it as described in `sider/README.md`. Without it, the app falls back to
+  RxNorm/RxClass plus the built-in rule table.
+- **API keys** go in `.env` (copy `.env.example`). Never commit `.env`.
+- **Tests:** `python -m unittest discover -s tests`
+
+## Data and privacy
+
+`EHR_Diabetic_Patients_MultiMed.xlsx` is a **synthetic** demo EHR. It contains no real
+patients. Check-in outputs (`ade_survey_*.json`, `patient_responses_*.json`) are written at
+runtime and are excluded from version control by `.gitignore`. The patient portal does not
+list other patients.
+
+## Related publication
+
+*Patient-Specific Adverse Drug Event Questionnaires Generated by LLMs* — IEEE Healthcon 2026.
+The companion evaluation harness lives in
+[t2dm-safety-eval-harness](https://github.com/mukeshshubhpatel/t2dm-safety-eval-harness).
+
+## Author
+
+**Mukesh Kumar Patel** — [Portfolio](https://mukeshshubhpatel.github.io/Website/) ·
+[LinkedIn](https://www.linkedin.com/in/mukesh-patel-413765154/) ·
+[Google Scholar](https://scholar.google.com/citations?user=WOQbbZcAAAAJ&hl=en)

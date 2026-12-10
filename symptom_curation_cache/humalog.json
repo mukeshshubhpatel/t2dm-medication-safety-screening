@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Hypoglycaemia",
+    "tier": "serious",
+    "question": "Have you felt shaky, dizzy, or confused recently?"
+  },
+  {
+    "term": "Anaphylactic shock",
+    "tier": "serious",
+    "question": "Have you had trouble breathing or swelling in your face or throat?"
+  },
+  {
+    "term": "Injection site reaction",
+    "tier": "routine",
+    "question": "Have you noticed any redness or swelling where you get your injections?"
+  },
+  {
+    "term": "Lipodystrophy",
+    "tier": "routine",
+    "question": "Have you noticed changes in the way your skin looks or feels where you get your injections?"
+  },
+  {
+    "term": "Nausea",
+    "tier": "routine",
+    "question": "Have you felt sick to your stomach or like you might throw up?"
+  },
+  {
+    "term": "Diarrhoea",
+    "tier": "routine",
+    "question": "Have you had loose or watery stools?"
+  },
+  {
+    "term": "Headache",
+    "tier": "routine",
+    "question": "Have you had any headaches lately?"
+  },
+  {
+    "term": "Sweating",
+    "tier": "routine",
+    "question": "Have you been sweating more than usual?"
+  },
+  {
+    "term": "Oedema",
+    "tier": "routine",
+    "question": "Have you noticed any swelling in your hands, feet, or legs?"
+  },
+  {
+    "term": "Weight increased",
+    "tier": "routine",
+    "question": "Have you gained weight recently without trying?"
+  }
+]

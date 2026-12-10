@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Dehydration",
+    "tier": "serious",
+    "question": "Have you felt very thirsty or had a dry mouth lately?"
+  },
+  {
+    "term": "Urinary tract infection",
+    "tier": "serious",
+    "question": "Have you had pain or burning when you urinate?"
+  },
+  {
+    "term": "Dizziness",
+    "tier": "serious",
+    "question": "Have you felt dizzy or lightheaded recently?"
+  },
+  {
+    "term": "Polyuria",
+    "tier": "routine",
+    "question": "Have you noticed that you are urinating more than usual?"
+  },
+  {
+    "term": "Nausea",
+    "tier": "routine",
+    "question": "Have you felt sick to your stomach or like you might throw up?"
+  },
+  {
+    "term": "Thirst",
+    "tier": "routine",
+    "question": "Have you been feeling very thirsty lately?"
+  },
+  {
+    "term": "Cystitis",
+    "tier": "serious",
+    "question": "Have you had pain in your lower abdomen or frequent need to urinate?"
+  },
+  {
+    "term": "Dysuria",
+    "tier": "serious",
+    "question": "Have you experienced pain when you urinate?"
+  },
+  {
+    "term": "Genital infection",
+    "tier": "serious",
+    "question": "Have you noticed any unusual discharge or irritation in your genital area?"
+  },
+  {
+    "term": "Vaginal infection",
+    "tier": "serious",
+    "question": "Have you had itching or unusual discharge from your vagina?"
+  }
+]

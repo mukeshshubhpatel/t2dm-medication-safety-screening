@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Abdominal pain",
+    "tier": "routine",
+    "question": "Have you had any stomach pain recently?"
+  },
+  {
+    "term": "Angioedema",
+    "tier": "serious",
+    "question": "Have you noticed any swelling in your face, lips, or throat?"
+  },
+  {
+    "term": "Dizziness",
+    "tier": "routine",
+    "question": "Have you felt dizzy or lightheaded lately?"
+  },
+  {
+    "term": "Fatigue",
+    "tier": "routine",
+    "question": "Have you been feeling unusually tired or weak?"
+  },
+  {
+    "term": "Chest pain",
+    "tier": "serious",
+    "question": "Have you experienced any pain or discomfort in your chest?"
+  },
+  {
+    "term": "Dyspnoea",
+    "tier": "serious",
+    "question": "Have you had any trouble breathing or shortness of breath?"
+  },
+  {
+    "term": "Anaphylactic shock",
+    "tier": "serious",
+    "question": "Have you had any severe allergic reactions, like trouble breathing or swelling?"
+  },
+  {
+    "term": "Agranulocytosis",
+    "tier": "serious",
+    "question": "Have you had any unusual infections or fevers?"
+  },
+  {
+    "term": "Oedema",
+    "tier": "routine",
+    "question": "Have you noticed any swelling in your legs or feet?"
+  },
+  {
+    "term": "Anxiety",
+    "tier": "routine",
+    "question": "Have you been feeling anxious or worried more than usual?"
+  }
+]

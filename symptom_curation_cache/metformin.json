@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Abdominal pain",
+    "tier": "serious",
+    "question": "Have you had any stomach pain that doesn't go away?"
+  },
+  {
+    "term": "Acidosis",
+    "tier": "serious",
+    "question": "Have you felt very tired or confused lately?"
+  },
+  {
+    "term": "Anaemia megaloblastic",
+    "tier": "serious",
+    "question": "Have you felt unusually weak or tired?"
+  },
+  {
+    "term": "Hypoglycaemia",
+    "tier": "serious",
+    "question": "Have you felt shaky, dizzy, or very hungry?"
+  },
+  {
+    "term": "Diarrhoea",
+    "tier": "routine",
+    "question": "Have you had loose or watery stools?"
+  },
+  {
+    "term": "Nausea",
+    "tier": "routine",
+    "question": "Have you felt like you might throw up?"
+  },
+  {
+    "term": "Fatigue",
+    "tier": "routine",
+    "question": "Have you felt more tired than usual?"
+  },
+  {
+    "term": "Dizziness",
+    "tier": "routine",
+    "question": "Have you felt lightheaded or dizzy?"
+  },
+  {
+    "term": "Chest pain",
+    "tier": "serious",
+    "question": "Have you had any pain or discomfort in your chest?"
+  },
+  {
+    "term": "Palpitations",
+    "tier": "serious",
+    "question": "Have you felt your heart racing or pounding?"
+  }
+]

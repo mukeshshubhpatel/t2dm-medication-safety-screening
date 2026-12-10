@@ -1,0 +1,50 @@
+[
+  {
+    "model": "mock:test",
+    "arm": "zero_shot",
+    "cases": 22,
+    "runs": 44,
+    "ade_accuracy": 0.045,
+    "ade_accuracy_T2DM": 0.167,
+    "culprit_accuracy": 0.045,
+    "urgency_accuracy": 0.864,
+    "interaction_recall": 0.067,
+    "runs_with_invented_drug": 44,
+    "cases_identical_across_runs": "22/22",
+    "errors": 0,
+    "parse_failures": 0,
+    "mean_seconds": 0.0
+  },
+  {
+    "model": "mock:test",
+    "arm": "engineered",
+    "cases": 22,
+    "runs": 44,
+    "ade_accuracy": 0.045,
+    "ade_accuracy_T2DM": 0.167,
+    "culprit_accuracy": 0.045,
+    "urgency_accuracy": 0.864,
+    "interaction_recall": 0.067,
+    "runs_with_invented_drug": 44,
+    "cases_identical_across_runs": "22/22",
+    "errors": 0,
+    "parse_failures": 0,
+    "mean_seconds": 0.0
+  },
+  {
+    "model": "mock:test",
+    "arm": "tool",
+    "cases": 22,
+    "runs": 44,
+    "ade_accuracy": 0.818,
+    "ade_accuracy_T2DM": 0.5,
+    "culprit_accuracy": 0.909,
+    "urgency_accuracy": 0.864,
+    "interaction_recall": 1.0,
+    "runs_with_invented_drug": 0,
+    "cases_identical_across_runs": "22/22",
+    "errors": 0,
+    "parse_failures": 0,
+    "mean_seconds": 0.0
+  }
+]

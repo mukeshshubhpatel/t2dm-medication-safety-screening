@@ -1,0 +1,49 @@
+
+        DRUG SAFETY DATABASE - T2DM Medications
+        
+        Metformin:
+        - ATC: A10BA02
+        - Class: Biguanide
+        - Common ADRs: Diarrhea (10-20%), nausea (5-10%), abdominal pain (5-10%)
+        - Severe ADRs: Lactic acidosis (0.03 cases/1000 patient-years)
+        - Contraindications: eGFR <30, metabolic acidosis, severe liver disease
+        - Half-life: 6.2 hours
+        
+        Glipizide:
+        - ATC: A10BB07
+        - Class: Sulfonylurea (second generation)
+        - Common ADRs: Hypoglycemia (2-5%), weight gain (2-5kg)
+        - Severe ADRs: Severe hypoglycemia (0.3-0.5 episodes/patient-year)
+        - Half-life: 2-5 hours
+        - Renal adjustment: Use with caution if eGFR <60
+        
+        Insulin Glargine:
+        - ATC: A10AE04
+        - Class: Long-acting insulin analog
+        - Common ADRs: Hypoglycemia (frequent), weight gain
+        - Onset: 1-2 hours
+        - Duration: 20-24 hours
+        - Peak: No pronounced peak
+        
+        Sitagliptin:
+        - ATC: A10BH01
+        - Class: DPP-4 inhibitor
+        - Common ADRs: Headache (5%), nasopharyngitis (5%)
+        - Severe ADRs: Acute pancreatitis (rare), arthralgia
+        - Half-life: 12 hours
+        
+        Empagliflozin:
+        - ATC: A10BK03
+        - Class: SGLT2 inhibitor
+        - Common ADRs: Genital mycotic infections (5-10%), UTIs (5%)
+        - Severe ADRs: Euglycemic DKA, Fournier's gangrene
+        - Half-life: 12.5 hours
+        - Renal adjustment: Not recommended if eGFR <30
+        
+        Semaglutide:
+        - ATC: A10BJ06
+        - Class: GLP-1 receptor agonist
+        - Common ADRs: Nausea (15-20%), vomiting (5-10%), diarrhea (10%)
+        - Severe ADRs: Pancreatitis, gallbladder disease
+        - Half-life: 7 days (weekly injection)
+        

@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Abdominal pain",
+    "tier": "routine",
+    "question": "Have you had any stomach pain lately?"
+  },
+  {
+    "term": "Decreased appetite",
+    "tier": "routine",
+    "question": "Have you noticed that you are eating less than usual?"
+  },
+  {
+    "term": "Dizziness",
+    "tier": "routine",
+    "question": "Have you felt dizzy or lightheaded recently?"
+  },
+  {
+    "term": "Chest pain",
+    "tier": "serious",
+    "question": "Have you experienced any pain in your chest?"
+  },
+  {
+    "term": "Dyspnoea",
+    "tier": "serious",
+    "question": "Have you had trouble breathing or felt short of breath?"
+  },
+  {
+    "term": "Arrhythmia",
+    "tier": "serious",
+    "question": "Have you felt your heart beating irregularly or too fast?"
+  },
+  {
+    "term": "Angioedema",
+    "tier": "serious",
+    "question": "Have you noticed any swelling in your face, lips, or throat?"
+  },
+  {
+    "term": "Anaphylactic shock",
+    "tier": "serious",
+    "question": "Have you had a severe allergic reaction, like trouble breathing or swelling?"
+  },
+  {
+    "term": "Musculoskeletal discomfort",
+    "tier": "routine",
+    "question": "Have you felt any aches or pains in your muscles or joints?"
+  },
+  {
+    "term": "Diarrhoea",
+    "tier": "routine",
+    "question": "Have you had loose or watery stools recently?"
+  }
+]

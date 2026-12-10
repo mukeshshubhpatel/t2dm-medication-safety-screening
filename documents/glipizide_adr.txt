@@ -1,0 +1,49 @@
+
+        GLIPIZIDE (Sulfonylurea) - Adverse Drug Reactions and Safety Information
+        
+        Common Adverse Reactions:
+        - Hypoglycemia (most significant risk, occurs in 2-5% of patients)
+        - Weight gain (2-5 kg on average)
+        - Gastrointestinal: nausea, heartburn, fullness
+        - Dermatologic: rash, urticaria (1.5%)
+        
+        Severe Adverse Reactions:
+        - Severe hypoglycemia leading to coma or seizures
+        - Hepatic porphyria
+        - Disulfiram-like reactions with alcohol
+        - SIADH and hyponatremia (especially in elderly)
+        
+        Risk Factors for Hypoglycemia:
+        - Missed meals or delayed eating
+        - Increased physical activity without calorie adjustment
+        - Renal impairment
+        - Hepatic impairment
+        - Age >65 years
+        - Concomitant use of other antidiabetic agents
+        
+        Hypoglycemia Symptoms (Symptom onset at glucose <70 mg/dL):
+        - Autonomic: sweating, palpitations, tremor, hunger, anxiety
+        - Neuroglycopenic: confusion, drowsiness, behavioral changes, visual disturbances
+        - Severe: seizure, coma
+        
+        Drug Interactions Increasing Hypoglycemia Risk:
+        - Other antidiabetics (insulin, metformin, SGLT2 inhibitors)
+        - Beta-blockers (mask symptoms)
+        - ACE inhibitors
+        - MAO inhibitors
+        - NSAIDs (high dose)
+        - Fluconazole
+        - Alcohol
+        
+        Drug Interactions Decreasing Efficacy:
+        - Thiazide diuretics
+        - Corticosteroids
+        - Estrogens
+        - Phenytoin
+        - Rifampin
+        
+        Clinical Management:
+        - Start at lowest effective dose (2.5-5 mg/day)
+        - Educate patient on hypoglycemia recognition and treatment (Rule of 15)
+        - Consider discontinuation if HbA1c targets not met after 6 months
+        

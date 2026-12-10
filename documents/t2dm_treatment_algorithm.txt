@@ -1,0 +1,38 @@
+
+        TYPE 2 DIABETES TREATMENT ALGORITHM (ADA 2024)
+        
+        First-line Therapy (ALL patients):
+        - Metformin (unless contraindicated)
+        - Comprehensive lifestyle modification (nutrition, exercise, weight loss)
+        
+        Add-on Therapy Considerations (based on comorbidities):
+        
+        For Patients with ASCVD or High Risk:
+        - GLP-1 RA with proven CVD benefit (liraglutide, semaglutide)
+        - SGLT2 inhibitor with proven CVD benefit (empagliflozin, canagliflozin)
+        
+        For Patients with Heart Failure:
+        - SGLT2 inhibitor (empagliflozin, dapagliflozin)
+        
+        For Patients with CKD:
+        - SGLT2 inhibitor (if eGFR ≥20)
+        - GLP-1 RA for additional kidney protection
+        
+        For Patients Requiring Weight Loss:
+        - Semaglutide (highest efficacy)
+        - Liraglutide
+        - Tirzepatide (dual GIP/GLP-1 RA)
+        
+        Intensification Options if HbA1c >1.5% above target:
+        - Basal insulin (glargine, degludec)
+        - Add GLP-1 RA before or with insulin
+        
+        Glycemic Targets:
+        - HbA1c <7% for most non-pregnant adults
+        - HbA1c <8% for those with limited life expectancy or complications
+        - Less stringent (<8-8.5%) for those with severe hypoglycemia or advanced disease
+        
+        Monitoring:
+        - HbA1c every 3-6 months
+        - CGM for those on insulin or with hypoglycemia unawareness
+        
