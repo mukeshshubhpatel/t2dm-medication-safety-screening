@@ -368,7 +368,7 @@ def main():
         print(f"  - {file.name}")
     print("\nFor ADA guidelines, please manually download from:")
     print("  https://diabetesjournals.org/care/issue/47/Supplement_1")
-    print("\nNext step: Run '2_process_documents.py'")
+    print("\nNext step: Run '2_build_knowledge_base.py documents' (add --upload to write to Pinecone)")
 
 if __name__ == "__main__":
     main()

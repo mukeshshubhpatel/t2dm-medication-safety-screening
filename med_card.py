@@ -1,12 +1,10 @@
-"""Shared medication-card UI: EHR lookup, recent-submission lookup, RAG engine
-init, and the side-effects / RAG-analysis renderers used by both
-Patient_portal_Sept26.py and Clinical_portal_Sept26.py.
+"""Shared medication-card UI: EHR lookup, RAG engine init, and the side-effects /
+RAG-analysis renderers. Used by Clinical_portal_Sept26.py (and the EHR lookup by
+Patient_survey_Sept26.py).
 """
 from __future__ import annotations
 
 import html
-import importlib.util
-import json
 from pathlib import Path
 
 import pandas as pd
@@ -92,74 +90,20 @@ def find_patients_by_name(name: str) -> list[dict]:
     return [_row_to_patient(row) for _, row in partial.iterrows()]
 
 
-# ── Recent patient submissions (sidebar quick-pick list) ───────────────────────
-
-def list_recent_submissions(limit: int = 15) -> list[dict]:
-    """Patients with a saved patient_responses_*.json, most recent first."""
-    entries = []
-    for f in APP_DIR.glob("patient_responses_*.json"):
-        try:
-            data = json.loads(f.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        pid = str(data.get("patient_id") or "").strip()
-        if not pid:
-            continue
-        name = data.get("patient_name") or (data.get("ehr_record") or {}).get("name") or ""
-        submission_time = str(data.get("submission_time") or "")
-        entries.append({
-            "patient_id": pid,
-            "name": name,
-            "submission_time": submission_time,
-            "mtime": f.stat().st_mtime,
-        })
-
-    def _sort_key(e):
-        return e["submission_time"] or "1970-01-01T00:00:00"
-
-    entries.sort(key=_sort_key, reverse=True)
-
-    # de-duplicate by patient_id (case-insensitive), keeping the most recent
-    seen = set()
-    deduped = []
-    for e in entries:
-        e["patient_id"] = e["patient_id"].upper()
-        if e["patient_id"] in seen:
-            continue
-        seen.add(e["patient_id"])
-        deduped.append(e)
-
-    return deduped[:limit]
-
-
-# ── RAG engine (lazy, shared across both portals) ─────────────────────────────
+# ── RAG engine (lazy, cached) ─────────────────────────────
 
 @st.cache_resource(show_spinner=False)
 def init_rag_engine():
     try:
         from rag_engine import T2DMRAGEngine  # type: ignore
-    except Exception:
-        try:
-            rag_path = APP_DIR / "4_rag_engine.py"
-            spec = importlib.util.spec_from_file_location("rag_engine_fallback", rag_path)
-            module = importlib.util.module_from_spec(spec)
-            spec.loader.exec_module(module)  # type: ignore[union-attr]
-            T2DMRAGEngine = module.T2DMRAGEngine
-        except Exception as exc:
-            st.session_state["_rag_import_error"] = str(exc)
-            return None
+    except Exception as exc:
+        st.session_state["_rag_import_error"] = str(exc)
+        return None
     try:
         return T2DMRAGEngine()
     except Exception as exc:
         st.session_state["_rag_init_error"] = str(exc)
         return None
-
-
-# ── Styles ─────────────────────────────────────────────────────────────────────
-
-def inject_med_card_styles():
-    """Kept for compatibility. All styling now comes from ui_theme.inject()."""
-    return None
 
 
 # ── Patient info + medication list ─────────────────────────────────────────────
@@ -220,13 +164,6 @@ def render_medication_grid(medications: list[dict]):
     cards = "".join(medication_card_html(m) for m in medications)
     if cards:
         st.markdown(f"<div class='ms-grid-2'>{cards}</div>", unsafe_allow_html=True)
-
-
-def render_side_effects_card(med: dict, idx: int):
-    """Single medication card (kept for compatibility; prefer render_medication_grid)."""
-    html_block = medication_card_html(med)
-    if html_block:
-        st.markdown(html_block, unsafe_allow_html=True)
 
 
 # ── RAG analysis (own page) ─────────────────────────────────────────────────────

@@ -1,6 +1,7 @@
 """
 Module 7: Patient Portal (View & Update)
-Run with: streamlit run 7_patient_portal.py --server.port 8503
+Legacy prototype, superseded by Patient_survey_Sept26.py.
+Run from the project folder: streamlit run legacy/7_patient_portal.py
 """
 
 from __future__ import annotations
@@ -16,11 +17,17 @@ from pathlib import Path
 import streamlit as st
 import streamlit.components.v1 as components
 
-from healthcare_ui import inject_theme
-from ade_utils import get_top_ades
+import sys
 
-APP_DIR   = Path(__file__).resolve().parent
-EHR_PATH  = APP_DIR / "EHR_Diabetic_Patients_MultiMed.xlsx"
+APP_DIR   = Path(__file__).resolve().parent   # legacy/: patient_responses_*.json
+ROOT      = APP_DIR.parent                   # project root: shared modules and EHR workbook
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(APP_DIR))
+
+from healthcare_ui import inject_theme  # noqa: E402
+from ade_utils import get_top_ades  # noqa: E402
+
+EHR_PATH  = ROOT / "EHR_Diabetic_Patients_MultiMed.xlsx"
 XML_NS    = {"a": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 
 st.set_page_config(

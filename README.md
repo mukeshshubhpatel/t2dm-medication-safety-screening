@@ -21,12 +21,11 @@ list; clinicians see a triaged review with linked medications, interactions and 
 
 1. `pip install -r requirements.txt`
 2. Copy `.env.example` to `.env` and fill in keys (only needed for RAG and LLM comparison).
-3. Double-click **`START_APPS.bat`**. It opens:
+3. Double-click **`START_APPS.bat`**. It starts two apps:
 
 | App | File | URL | Who uses it |
 | --- | --- | --- | --- |
 | Symptom check-in | `Patient_survey_Sept26.py` | http://localhost:8505 | Patient |
-| Patient portal | `Patient_portal_Sept26.py` | http://localhost:8503 | Patient |
 | Clinical portal | `Clinical_portal_Sept26.py` | http://localhost:8504 | Clinician |
 
 4. Double-click **`RUN_TESTS.bat`** to run the unit tests and both evaluations.
@@ -43,7 +42,7 @@ survey_engine.py ── candidate symptoms S, merged across drugs
    │                Algorithm 1 scoring  P = αA + βV + θF + δC
    │                patient's concern first → red flags → by priority, top K = 6
    ▼
-Patient_survey_Sept26.py ── patient answers → ade_survey_<ID>_<time>.json
+Patient_survey_Sept26.py ── patient answers → responses/ade_survey_<ID>_<time>.json
    ▼
 Clinical_portal_Sept26.py
    ├─ Check-in Review: triage queue (URGENT / REVIEW / ROUTINE), answers,
@@ -64,17 +63,43 @@ clinical_logic.py ── interactions (20 rules), anticholinergic burden (ACB),
 | `clinical_logic.py` | Interactions, ACB, sedative load, cascades, hypoglycemia risk (pure, tested) |
 | `survey_review.py` | Loads and triages submitted check-ins (pure, tested) |
 | `clinical_review_ui.py` | Streamlit views for the clinical portal |
-| `med_card.py`, `healthcare_ui.py` | Shared EHR lookup, cards and styling |
-| `rag_engine_impl.py` (`rag_engine.py`) | RAG engine |
+| `med_card.py`, `ui_theme.py` | Shared EHR lookup, medication cards and styling |
+| `rag_engine_impl.py` (`rag_engine.py`) | RAG engine: Pinecone retrieval + cited LLM summary |
+| `2_build_knowledge_base.py` | Builds / updates the Pinecone knowledge base from PDFs |
 | `symptom_curation.py` | Optional LLM symptom curation (off by default) |
 | `tests/` | Unit tests: `python -m unittest discover -s tests` |
 | `evaluation/` | 22-vignette evaluation, Algorithm 1 analysis, LLM comparison |
 
-Older apps from the first prototype (`5_patient_interface.py`, `6_Clinical_dashboard.py`,
-`7_patient_portal.py`) still run but are superseded by the three apps above.
-`6_Clinical_dashboard.py` now takes its rules from `ade_utils.py` and `clinical_logic.py`.
-The knowledge-base pipeline is `1_download_documents.py` → `2_process_documents.py` →
-`3_create_embeddings.py`.
+## Folder layout
+
+| Folder | Contents |
+| --- | --- |
+| *(root)* | The two apps, the shared modules above, the synthetic EHR workbook and the start/test scripts |
+| `responses/` | Check-ins saved by the symptom check-in (created at runtime, not in git) |
+| `tests/` | Unit tests |
+| `evaluation/` | Evaluation scripts; outputs in `evaluation/results/` |
+| `documents/` | Reference text for the RAG knowledge base |
+| `sider/` | SIDER side-effect files (downloaded separately, not in git) |
+| `symptom_curation_cache/` | Cached LLM symptom curation per drug |
+| `legacy/` | First-prototype apps (`5_patient_interface.py`, `6_Clinical_dashboard.py`, `7_patient_portal.py`) and their `healthcare_ui.py` styling. Superseded by the two apps above; they still run from the project folder, e.g. `streamlit run legacy/6_Clinical_dashboard.py` |
+
+### Knowledge base (RAG)
+
+The Evidence analysis tab searches a Pinecone index (`PINECONE_INDEX_NAME`, namespace
+`PINECONE_NAMESPACE`) built from 30 reference PDFs: FDA labels, ADA Standards of Care 2024
+sections and journal articles. The index embeds text itself with `llama-text-embed-v2`, so
+documents and questions are always embedded by the same model and no embedding key is needed.
+
+To add documents or rebuild it, put the PDFs (or .txt files) in one folder and run:
+
+```
+python 2_build_knowledge_base.py "C:/path/to/folder"            # dry run: lists chunks, sends nothing
+python 2_build_knowledge_base.py "C:/path/to/folder" --upload   # writes to Pinecone
+```
+
+It splits each file into ~1,000-character chunks with 150 characters of overlap, indexes
+identical files once, and replaces a file's old chunks when it is uploaded again.
+`1_download_documents.py` fetches some public guideline documents into `documents/`.
 
 ## Configuration
 
@@ -129,9 +154,9 @@ interaction or miss a serious side effect.
 ## Data and privacy
 
 `EHR_Diabetic_Patients_MultiMed.xlsx` is a **synthetic** demo EHR. It contains no real
-patients. Check-in outputs (`ade_survey_*.json`, `patient_responses_*.json`) are written at
-runtime and are excluded from version control by `.gitignore`. The patient portal does not
-list other patients.
+patients. Check-in outputs (`responses/ade_survey_*.json`, and the legacy apps'
+`patient_responses_*.json`) are written at runtime and are excluded from version control by
+`.gitignore`. The symptom check-in shows a patient only their own name, never other patients.
 
 ## Related publication
 

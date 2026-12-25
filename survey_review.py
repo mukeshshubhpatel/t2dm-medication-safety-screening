@@ -8,11 +8,12 @@ from pathlib import Path
 
 log = logging.getLogger(__name__)
 APP_DIR = Path(__file__).resolve().parent
+RESPONSES_DIR = APP_DIR / "responses"  # check-ins saved by Patient_survey_Sept26.py
 
 TRIAGE_ORDER = {"URGENT": 0, "REVIEW": 1, "ROUTINE": 2}
 
 
-def load_surveys(folder: Path = APP_DIR) -> list[dict]:
+def load_surveys(folder: Path = RESPONSES_DIR) -> list[dict]:
     """All saved ade_survey_*.json files, newest first, with a triage level attached."""
     surveys = []
     for f in folder.glob("ade_survey_*.json"):

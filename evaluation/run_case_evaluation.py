@@ -204,14 +204,16 @@ def fk_grade(text):
     if not words: return 0.0
     return 0.39 * len(words) / sents + 11.8 * sum(map(syllables, words)) / len(words) - 15.59
 
-# ── interactions: the dashboard's rule table, read without importing Streamlit UI
+# ── interactions: the rule table in clinical_logic.py, read without importing it
 def load_interaction_rules():
-    src = (ROOT / "6_Clinical_dashboard.py").read_text(encoding="utf-8")
+    src = (ROOT / "clinical_logic.py").read_text(encoding="utf-8")
     for node in ast.parse(src).body:
         if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "INTERACTION_RULES":
             return ast.literal_eval(node.value)
     return []
 IX_RULES = load_interaction_rules()
+if not IX_RULES:
+    raise SystemExit("No INTERACTION_RULES found in clinical_logic.py")
 def detect_interactions(meds):
     found = []
     for i, a in enumerate(meds):

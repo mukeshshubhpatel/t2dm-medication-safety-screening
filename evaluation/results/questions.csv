@@ -1,252 +1,237 @@
 case,key,tier,source,question,fk_grade,names_drug,triggering
 1,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
-1,worsening_heart_failure,serious,rule catalog,"Have you had new or worse swelling in your legs or belly, shortness of breath, or sudden weight gain over a few days?",7.7,False,amlodipine
-1,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,amlodipine;lisinopril
-1,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
-1,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,amlodipine
-1,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,lisinopril
+1,dehydration,serious,rule catalog,"Have you felt very thirsty, dizzy when standing up, or noticed you're urinating much less than usual?",9.8,False,furosemide
+1,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,acetaminophen
+1,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
+1,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril;furosemide
+1,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,sertraline
+1,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,furosemide;sertraline
+1,severe_sedation,serious,rule catalog,"Have you felt so drowsy that it affected your breathing, or had trouble waking up?",6.8,False,lorazepam
+1,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,furosemide;zolpidem;lorazepam;sertraline;oxybutynin
+1,confusion_memory,serious,rule catalog,"Have you or your family noticed new confusion, memory problems, or trouble finding words?",10.9,False,zolpidem;lorazepam;oxybutynin
+1,serotonin_syndrome,serious,rule catalog,"Have you had fever, heavy sweating, muscle twitching or jerking, and felt agitated, all at the same time?",9.1,False,sertraline
+1,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,sertraline
+1,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,sertraline
+1,constipation,routine,rule catalog,"Have you had trouble having a bowel movement, or gone less often than usual?",7.6,False,oxybutynin
 1,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,amlodipine
-1,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,amlodipine;lisinopril
-1,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,amlodipine;lisinopril
+1,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,amlodipine;lisinopril;furosemide;zolpidem;lorazepam
+1,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
 1,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
 1,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,amlodipine
 1,flushing,routine,rule catalog,Have you had sudden warmth or redness in your face or neck?,2.9,False,amlodipine
-1,llm_abdominalpain,routine,LLM cache,Have you had any stomach pain?,2.5,False,amlodipine
-1,llm_swelling,routine,LLM cache,Have you noticed any swelling in your legs or feet?,4.8,False,amlodipine
-1,llm_chestpain,serious,LLM cache,Have you had any pain or discomfort in your chest?,3.7,False,amlodipine;lisinopril
-1,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,amlodipine;lisinopril
-1,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,amlodipine;lisinopril
-1,llm_gingivalhyperplasia,routine,LLM cache,Have you noticed any swelling or growth in your gums?,4.8,False,amlodipine
-1,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-1,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-1,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-2,hypoglycemia,serious,rule catalog,"Have you recently experienced shakiness, sweating, or feeling lightheaded?",14.1,False,metformin
+1,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,sertraline
+1,increased_urination,routine,rule catalog,Have you been urinating more often than usual?,6.7,False,furosemide
+1,anxiety,routine,rule catalog,"Have you felt more nervous, restless, or on edge than usual?",3.7,False,sertraline
+1,drowsiness,routine,rule catalog,Have you felt unusually sleepy or drowsy during the day?,7.2,False,zolpidem;lorazepam
+1,muscle_cramps,routine,rule catalog,Have you had muscle cramps?,0.5,False,furosemide
+1,dry_mouth,routine,rule catalog,Has your mouth felt unusually dry?,4.4,False,oxybutynin
 2,lactic_acidosis,serious,rule catalog,"Have you had sudden, severe tiredness along with muscle pain, trouble breathing, or an upset stomach that came on quickly?",10.5,False,metformin
 2,vitamin_b12_deficiency,serious,rule catalog,"Has a doctor or blood test told you that your vitamin B12 level is low, or have you felt numbness/tingling in your hands or feet?",9.1,False,metformin
 2,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
 2,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,atorvastatin
 2,myopathy,serious,rule catalog,"Have you had new muscle pain, soreness, or weakness in your arms or legs that you haven't had before?",7.3,False,atorvastatin
 2,rhabdomyolysis,serious,rule catalog,Have you had severe muscle pain or weakness along with dark or tea-colored urine?,7.6,False,atorvastatin
-2,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril;atorvastatin
+2,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
 2,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
-2,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,gabapentin
+2,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,paroxetine;gabapentin
+2,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,paroxetine
 2,severe_sedation,serious,rule catalog,"Have you felt so drowsy that it affected your breathing, or had trouble waking up?",6.8,False,gabapentin
-2,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,metformin;atorvastatin
-2,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,metformin;atorvastatin
+2,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,tamsulosin;oxybutynin;diphenhydramine;paroxetine;amitriptyline;gabapentin
+2,confusion_memory,serious,rule catalog,"Have you or your family noticed new confusion, memory problems, or trouble finding words?",10.9,False,oxybutynin;diphenhydramine;amitriptyline
+2,serotonin_syndrome,serious,rule catalog,"Have you had fever, heavy sweating, muscle twitching or jerking, and felt agitated, all at the same time?",9.1,False,paroxetine
+2,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,paroxetine;metformin;atorvastatin
+2,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,paroxetine;metformin
+2,constipation,routine,rule catalog,"Have you had trouble having a bowel movement, or gone less often than usual?",7.6,False,oxybutynin;diphenhydramine;amitriptyline
 2,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,metformin
-2,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,metformin;lisinopril;atorvastatin
+2,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,metformin
 2,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,atorvastatin
-2,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,gabapentin;metformin;lisinopril;atorvastatin
-2,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,metformin;lisinopril
+2,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,tamsulosin;amitriptyline;gabapentin;lisinopril
+2,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
 2,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
 2,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,gabapentin
 2,muscle_joint_pain,routine,rule catalog,Have you had muscle aches or joint pain?,2.3,False,atorvastatin
-2,palpitations,serious,rule catalog,"Have you noticed your heart pounding, fluttering, or racing?",7.6,False,metformin
-2,drowsiness,routine,rule catalog,Have you felt unusually sleepy or drowsy during the day?,7.2,False,gabapentin
-2,llm_abdominalpain,serious,LLM cache,Have you had any stomach pain that doesn't go away?,3.7,False,metformin;atorvastatin
-2,llm_acidosis,serious,LLM cache,Have you felt very tired or confused lately?,8.2,False,metformin
-2,llm_anaemiamegaloblastic,serious,LLM cache,Have you felt unusually weak or tired?,5.7,False,metformin
-2,llm_chestpain,serious,LLM cache,Have you had any pain or discomfort in your chest?,3.7,False,metformin;lisinopril;atorvastatin
-2,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-2,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,lisinopril;atorvastatin
-2,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-2,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,lisinopril;atorvastatin
-2,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-2,llm_anaphylacticshock,serious,LLM cache,"Have you had a severe allergic reaction, like trouble breathing or swelling?",7.8,False,atorvastatin
-2,llm_musculoskeletaldiscomfort,routine,LLM cache,Have you felt any aches or pains in your muscles or joints?,3.8,False,atorvastatin
-3,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,True,lisinopril
-3,dehydration,serious,rule catalog,"Have you felt very thirsty, dizzy when standing up, or noticed you're urinating much less than usual?",9.8,False,empagliflozin
+2,palpitations,serious,rule catalog,"Have you noticed your heart pounding, fluttering, or racing?",7.6,False,amitriptyline
+2,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,paroxetine
+2,anxiety,routine,rule catalog,"Have you felt more nervous, restless, or on edge than usual?",3.7,False,paroxetine
+2,drowsiness,routine,rule catalog,Have you felt unusually sleepy or drowsy during the day?,7.2,False,diphenhydramine;amitriptyline;gabapentin
+2,dry_mouth,routine,rule catalog,Has your mouth felt unusually dry?,4.4,False,oxybutynin;diphenhydramine;amitriptyline
+3,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,True,spironolactone;lisinopril;potassium
+3,dehydration,serious,rule catalog,"Have you felt very thirsty, dizzy when standing up, or noticed you're urinating much less than usual?",9.8,False,furosemide;empagliflozin
 3,euglycemic_ketoacidosis,serious,rule catalog,"Have you had nausea, vomiting, belly pain, or unusually fast, deep breathing, even if your blood sugar reading looked normal?",11.7,False,empagliflozin
 3,urinary_tract_infection,serious,rule catalog,"Have you had pain or burning when you urinate, or needed to urinate much more often than usual, possibly with a fever?",10.7,False,empagliflozin
 3,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
-3,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
-3,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,empagliflozin
-3,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,lisinopril
-3,dizziness,serious,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,lisinopril;empagliflozin
-3,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
+3,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,furosemide;spironolactone;lisinopril
+3,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,metoprolol
+3,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,True,furosemide
+3,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,furosemide
+3,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,potassium
+3,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,furosemide;spironolactone;lisinopril;metoprolol
+3,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril;metoprolol
 3,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
-3,increased_urination,routine,rule catalog,Have you been urinating more often than usual?,6.7,False,empagliflozin
+3,increased_urination,routine,rule catalog,Have you been urinating more often than usual?,6.7,False,furosemide;spironolactone;empagliflozin
 3,genital_yeast_infection,routine,rule catalog,Have you had itching or irritation in your genital area?,8.4,False,empagliflozin
 3,thirst,routine,rule catalog,Have you felt unusually thirsty?,7.6,False,empagliflozin
-3,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-3,llm_chestpain,serious,LLM cache,Have you experienced any pain or discomfort in your chest?,7.2,False,lisinopril
-3,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,lisinopril
-3,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-3,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,lisinopril
-3,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-3,llm_polyuria,routine,LLM cache,Have you noticed that you are urinating more than usual?,7.2,False,empagliflozin
-3,llm_cystitis,serious,LLM cache,Have you had pain in your lower abdomen or frequent need to urinate?,6.7,False,empagliflozin
-3,llm_dysuria,serious,LLM cache,Have you experienced pain when you urinate?,7.4,False,empagliflozin
-3,llm_genitalinfection,serious,LLM cache,Have you noticed any unusual discharge or irritation in your genital area?,12.7,False,empagliflozin
-3,llm_vaginalinfection,serious,LLM cache,Have you had itching or unusual discharge from your vagina?,7.2,False,empagliflozin
+3,muscle_cramps,routine,rule catalog,Have you had muscle cramps?,0.5,False,furosemide
+4,vitamin_b12_deficiency,serious,rule catalog,"Has a doctor or blood test told you that your vitamin B12 level is low, or have you felt numbness/tingling in your hands or feet?",9.1,False,omeprazole
 4,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
-4,worsening_heart_failure,serious,rule catalog,"Have you had new or worse swelling in your legs or belly, shortness of breath, or sudden weight gain over a few days?",7.7,False,amlodipine
-4,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,amlodipine;lisinopril
+4,bone_loss,serious,rule catalog,Has a doctor told you that you have weak bones (osteoporosis) or have you broken a bone without a serious injury?,10.6,False,omeprazole
+4,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
 4,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
-4,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,amlodipine
-4,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, or bleeding that won't stop?",2.9,False,aspirin
-4,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,aspirin
-4,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,lisinopril
-4,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,amlodipine
+4,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, blood in your urine, or bleeding or large bruises that are hard to explain?",7.2,False,aspirin
+4,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,escitalopram
+4,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,omeprazole;escitalopram
+4,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,escitalopram
+4,serotonin_syndrome,serious,rule catalog,"Have you had fever, heavy sweating, muscle twitching or jerking, and felt agitated, all at the same time?",9.1,False,escitalopram
+4,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,escitalopram
+4,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,omeprazole;escitalopram
+4,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,alendronate;aspirin
+4,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,amlodipine;omeprazole
 4,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,amlodipine;lisinopril
-4,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,amlodipine;lisinopril
+4,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
 4,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
 4,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,amlodipine
 4,flushing,routine,rule catalog,Have you had sudden warmth or redness in your face or neck?,2.9,False,amlodipine
+4,muscle_joint_pain,routine,rule catalog,Have you had muscle aches or joint pain?,2.3,False,alendronate
+4,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,escitalopram
 4,bruising,routine,rule catalog,Have you noticed you bruise more easily than before?,6.3,False,aspirin
-4,llm_abdominalpain,routine,LLM cache,Have you had any stomach pain?,2.5,False,amlodipine
-4,llm_swelling,routine,LLM cache,Have you noticed any swelling in your legs or feet?,4.8,False,amlodipine
-4,llm_chestpain,serious,LLM cache,Have you had any pain or discomfort in your chest?,3.7,False,amlodipine;lisinopril
-4,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,amlodipine;lisinopril
-4,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,amlodipine;lisinopril
-4,llm_gingivalhyperplasia,routine,LLM cache,Have you noticed any swelling or growth in your gums?,4.8,False,amlodipine
-4,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-4,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-4,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-5,hypoglycemia,serious,rule catalog,"Have you recently experienced shakiness, sweating, or feeling lightheaded?",14.1,False,metformin
+4,anxiety,routine,rule catalog,"Have you felt more nervous, restless, or on edge than usual?",3.7,False,escitalopram
 5,lactic_acidosis,serious,rule catalog,"Have you had sudden, severe tiredness along with muscle pain, trouble breathing, or an upset stomach that came on quickly?",10.5,False,metformin
 5,vitamin_b12_deficiency,serious,rule catalog,"Has a doctor or blood test told you that your vitamin B12 level is low, or have you felt numbness/tingling in your hands or feet?",9.1,False,metformin
 5,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
 5,dehydration,serious,rule catalog,"Have you felt very thirsty, dizzy when standing up, or noticed you're urinating much less than usual?",9.8,False,empagliflozin
 5,euglycemic_ketoacidosis,serious,rule catalog,"Have you had nausea, vomiting, belly pain, or unusually fast, deep breathing, even if your blood sugar reading looked normal?",11.7,False,empagliflozin
 5,urinary_tract_infection,serious,rule catalog,"Have you had pain or burning when you urinate, or needed to urinate much more often than usual, possibly with a fever?",10.7,False,empagliflozin
-5,worsening_heart_failure,serious,rule catalog,"Have you had new or worse swelling in your legs or belly, shortness of breath, or sudden weight gain over a few days?",7.7,False,amlodipine
 5,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,atorvastatin
 5,myopathy,serious,rule catalog,"Have you had new muscle pain, soreness, or weakness in your arms or legs that you haven't had before?",7.3,False,atorvastatin
 5,rhabdomyolysis,serious,rule catalog,Have you had severe muscle pain or weakness along with dark or tea-colored urine?,7.6,False,atorvastatin
-5,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril;atorvastatin;amlodipine
+5,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
 5,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
-5,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,amlodipine
-5,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, or bleeding that won't stop?",2.9,False,aspirin
-5,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium or potassium level is low, or have you had confusion or severe weakness?",10.0,False,hydrochlorothiazide
+5,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, blood in your urine, or bleeding or large bruises that are hard to explain?",7.2,False,aspirin
+5,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,hydrochlorothiazide
 5,gout,serious,rule catalog,"Have you had sudden, severe joint pain and swelling that often starts in the big toe?",5.4,False,hydrochlorothiazide
-5,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,metformin;empagliflozin;atorvastatin
-5,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,metformin;atorvastatin
+5,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,metformin;atorvastatin
+5,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,metformin
 5,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,metformin;aspirin
-5,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,lisinopril;metformin;atorvastatin
+5,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,metformin
 5,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,atorvastatin;amlodipine
-5,dizziness,serious,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,lisinopril;metformin;empagliflozin;atorvastatin;amlodipine;hydrochlorothiazide
-5,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril;metformin;amlodipine
+5,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,lisinopril;amlodipine;hydrochlorothiazide
+5,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
 5,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
 5,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,amlodipine
 5,flushing,routine,rule catalog,Have you had sudden warmth or redness in your face or neck?,2.9,False,amlodipine
 5,muscle_joint_pain,routine,rule catalog,Have you had muscle aches or joint pain?,2.3,False,atorvastatin
-5,palpitations,serious,rule catalog,"Have you noticed your heart pounding, fluttering, or racing?",7.6,False,metformin
 5,increased_urination,routine,rule catalog,Have you been urinating more often than usual?,6.7,False,empagliflozin;hydrochlorothiazide
 5,genital_yeast_infection,routine,rule catalog,Have you had itching or irritation in your genital area?,8.4,False,empagliflozin
 5,thirst,routine,rule catalog,Have you felt unusually thirsty?,7.6,False,empagliflozin
 5,bruising,routine,rule catalog,Have you noticed you bruise more easily than before?,6.3,False,aspirin
 5,muscle_cramps,routine,rule catalog,Have you had muscle cramps?,0.5,False,hydrochlorothiazide
-5,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-5,llm_chestpain,serious,LLM cache,Have you experienced any pain or discomfort in your chest?,7.2,False,lisinopril;metformin;atorvastatin;amlodipine
-5,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,lisinopril;atorvastatin;amlodipine
-5,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-5,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,lisinopril;atorvastatin;amlodipine
-5,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-5,llm_abdominalpain,serious,LLM cache,Have you had any stomach pain that doesn't go away?,3.7,False,metformin;atorvastatin;amlodipine
-5,llm_acidosis,serious,LLM cache,Have you felt very tired or confused lately?,8.2,False,metformin
-5,llm_anaemiamegaloblastic,serious,LLM cache,Have you felt unusually weak or tired?,5.7,False,metformin
-5,llm_polyuria,routine,LLM cache,Have you noticed that you are urinating more than usual?,7.2,False,empagliflozin
-5,llm_cystitis,serious,LLM cache,Have you had pain in your lower abdomen or frequent need to urinate?,6.7,False,empagliflozin
-5,llm_dysuria,serious,LLM cache,Have you experienced pain when you urinate?,7.4,False,empagliflozin
-5,llm_genitalinfection,serious,LLM cache,Have you noticed any unusual discharge or irritation in your genital area?,12.7,False,empagliflozin
-5,llm_vaginalinfection,serious,LLM cache,Have you had itching or unusual discharge from your vagina?,7.2,False,empagliflozin
-5,llm_anaphylacticshock,serious,LLM cache,"Have you had a severe allergic reaction, like trouble breathing or swelling?",7.8,False,atorvastatin
-5,llm_musculoskeletaldiscomfort,routine,LLM cache,Have you felt any aches or pains in your muscles or joints?,3.8,False,atorvastatin
-5,llm_swelling,routine,LLM cache,Have you noticed any swelling in your legs or feet?,4.8,False,amlodipine
-5,llm_gingivalhyperplasia,routine,LLM cache,Have you noticed any swelling or growth in your gums?,4.8,False,amlodipine
-6,hypoglycemia,serious,rule catalog,"Have you recently experienced shakiness, sweating, or feeling lightheaded?",14.1,False,glyburide;insulin;metformin
+6,hypoglycemia,serious,rule catalog,"Have you recently experienced shakiness, sweating, or feeling lightheaded?",14.1,False,glyburide;insulin
 6,lactic_acidosis,serious,rule catalog,"Have you had sudden, severe tiredness along with muscle pain, trouble breathing, or an upset stomach that came on quickly?",10.5,False,metformin
-6,vitamin_b12_deficiency,serious,rule catalog,"Has a doctor or blood test told you that your vitamin B12 level is low, or have you felt numbness/tingling in your hands or feet?",9.1,False,metformin
+6,vitamin_b12_deficiency,serious,rule catalog,"Has a doctor or blood test told you that your vitamin B12 level is low, or have you felt numbness/tingling in your hands or feet?",9.1,False,metformin;pantoprazole
 6,hypokalemia,serious,rule catalog,"Has a doctor or blood test told you that your potassium level is low, or have you had muscle cramps or weakness along with an irregular heartbeat?",11.5,False,insulin
 6,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
+6,dehydration,serious,rule catalog,"Have you felt very thirsty, dizzy when standing up, or noticed you're urinating much less than usual?",9.8,False,furosemide
 6,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,atorvastatin
 6,myopathy,serious,rule catalog,"Have you had new muscle pain, soreness, or weakness in your arms or legs that you haven't had before?",7.3,False,atorvastatin
 6,rhabdomyolysis,serious,rule catalog,Have you had severe muscle pain or weakness along with dark or tea-colored urine?,7.6,False,atorvastatin
-6,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril;atorvastatin
-6,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
-6,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, or bleeding that won't stop?",2.9,False,aspirin
+6,bone_loss,serious,rule catalog,Has a doctor told you that you have weak bones (osteoporosis) or have you broken a bone without a serious injury?,10.6,False,pantoprazole
+6,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
+6,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril;furosemide
+6,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,metoprolol
+6,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, blood in your urine, or bleeding or large bruises that are hard to explain?",7.2,False,aspirin
 6,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,gabapentin
+6,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,furosemide;pantoprazole
 6,severe_sedation,serious,rule catalog,"Have you felt so drowsy that it affected your breathing, or had trouble waking up?",6.8,False,gabapentin
+6,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,furosemide;gabapentin
 6,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,glyburide;metformin;atorvastatin
-6,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,metformin;atorvastatin
+6,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,metformin;pantoprazole
 6,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,metformin;aspirin
-6,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,metformin;lisinopril;atorvastatin
+6,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,metformin
 6,weight_gain,routine,rule catalog,Have you gained weight without trying to?,2.3,False,glyburide;insulin
 6,injection_site_irritation,routine,rule catalog,"Have you had redness, itching, or a lump where you give yourself an injection?",5.9,False,insulin
-6,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,atorvastatin
-6,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,metformin;lisinopril;atorvastatin;gabapentin
-6,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,metformin;lisinopril
+6,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,atorvastatin;pantoprazole
+6,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,lisinopril;metoprolol;furosemide;gabapentin
+6,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril;metoprolol
 6,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
 6,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,gabapentin
 6,muscle_joint_pain,routine,rule catalog,Have you had muscle aches or joint pain?,2.3,False,atorvastatin
-6,palpitations,serious,rule catalog,"Have you noticed your heart pounding, fluttering, or racing?",7.6,False,metformin
+6,increased_urination,routine,rule catalog,Have you been urinating more often than usual?,6.7,False,furosemide
 6,bruising,routine,rule catalog,Have you noticed you bruise more easily than before?,6.3,False,aspirin
 6,drowsiness,routine,rule catalog,Have you felt unusually sleepy or drowsy during the day?,7.2,False,gabapentin
-6,llm_abdominalpain,serious,LLM cache,Have you had any stomach pain that doesn't go away?,3.7,False,metformin;atorvastatin
-6,llm_acidosis,serious,LLM cache,Have you felt very tired or confused lately?,8.2,False,metformin
-6,llm_anaemiamegaloblastic,serious,LLM cache,Have you felt unusually weak or tired?,5.7,False,metformin
-6,llm_chestpain,serious,LLM cache,Have you had any pain or discomfort in your chest?,3.7,False,metformin;lisinopril;atorvastatin
-6,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-6,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,lisinopril;atorvastatin
-6,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-6,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,lisinopril;atorvastatin
-6,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-6,llm_anaphylacticshock,serious,LLM cache,"Have you had a severe allergic reaction, like trouble breathing or swelling?",7.8,False,atorvastatin
-6,llm_musculoskeletaldiscomfort,routine,LLM cache,Have you felt any aches or pains in your muscles or joints?,3.8,False,atorvastatin
-7,worsening_heart_failure,serious,rule catalog,"Have you had new or worse swelling in your legs or belly, shortness of breath, or sudden weight gain over a few days?",7.7,False,amlodipine
-7,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,amlodipine
-7,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,amlodipine
-7,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, or bleeding that won't stop?",2.9,False,aspirin
-7,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium or potassium level is low, or have you had confusion or severe weakness?",10.0,False,hydrochlorothiazide
+6,muscle_cramps,routine,rule catalog,Have you had muscle cramps?,0.5,False,furosemide
+7,vitamin_b12_deficiency,serious,rule catalog,"Has a doctor or blood test told you that your vitamin B12 level is low, or have you felt numbness/tingling in your hands or feet?",9.1,False,omeprazole
+7,bone_loss,serious,rule catalog,Has a doctor told you that you have weak bones (osteoporosis) or have you broken a bone without a serious injury?,10.6,False,omeprazole
+7,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, blood in your urine, or bleeding or large bruises that are hard to explain?",7.2,False,aspirin
+7,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,escitalopram
+7,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,escitalopram;hydrochlorothiazide;omeprazole
 7,gout,serious,rule catalog,"Have you had sudden, severe joint pain and swelling that often starts in the big toe?",5.4,False,hydrochlorothiazide
+7,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,metoclopramide;prochlorperazine;escitalopram;zolpidem
+7,confusion_memory,serious,rule catalog,"Have you or your family noticed new confusion, memory problems, or trouble finding words?",10.9,False,zolpidem
+7,parkinsonism,serious,rule catalog,"Have you noticed new shaking, stiffness, slower movements, or a shuffling walk?",8.8,False,metoclopramide;prochlorperazine
+7,serotonin_syndrome,serious,rule catalog,"Have you had fever, heavy sweating, muscle twitching or jerking, and felt agitated, all at the same time?",9.1,False,escitalopram
+7,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,escitalopram
+7,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,escitalopram;omeprazole
 7,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,aspirin
-7,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,amlodipine
-7,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,amlodipine;hydrochlorothiazide
-7,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,amlodipine
+7,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,amlodipine;omeprazole
+7,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,amlodipine;hydrochlorothiazide;zolpidem
 7,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,amlodipine
 7,flushing,routine,rule catalog,Have you had sudden warmth or redness in your face or neck?,2.9,False,amlodipine
+7,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,escitalopram
 7,increased_urination,routine,rule catalog,Have you been urinating more often than usual?,6.7,False,hydrochlorothiazide
 7,bruising,routine,rule catalog,Have you noticed you bruise more easily than before?,6.3,False,aspirin
+7,anxiety,routine,rule catalog,"Have you felt more nervous, restless, or on edge than usual?",3.7,False,metoclopramide;prochlorperazine;escitalopram
+7,drowsiness,routine,rule catalog,Have you felt unusually sleepy or drowsy during the day?,7.2,False,metoclopramide;prochlorperazine;zolpidem
 7,muscle_cramps,routine,rule catalog,Have you had muscle cramps?,0.5,False,hydrochlorothiazide
-7,llm_abdominalpain,routine,LLM cache,Have you had any stomach pain?,2.5,False,amlodipine
-7,llm_swelling,routine,LLM cache,Have you noticed any swelling in your legs or feet?,4.8,False,amlodipine
-7,llm_chestpain,serious,LLM cache,Have you had any pain or discomfort in your chest?,3.7,False,amlodipine
-7,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,amlodipine
-7,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,amlodipine
-7,llm_gingivalhyperplasia,routine,LLM cache,Have you noticed any swelling or growth in your gums?,4.8,False,amlodipine
-8,worsening_heart_failure,serious,rule catalog,"Have you had new or worse swelling in your legs or belly, shortness of breath, or sudden weight gain over a few days?",7.7,False,amlodipine
-8,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,amlodipine
-8,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,amlodipine
+8,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,acetaminophen
+8,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,donepezil
+8,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,donepezil
+8,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,donepezil
 8,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,amlodipine
 8,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,amlodipine
-8,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,amlodipine
 8,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,amlodipine
 8,flushing,routine,rule catalog,Have you had sudden warmth or redness in your face or neck?,2.9,False,amlodipine
-8,llm_abdominalpain,routine,LLM cache,Have you had any stomach pain?,2.5,False,amlodipine
-8,llm_swelling,routine,LLM cache,Have you noticed any swelling in your legs or feet?,4.8,False,amlodipine
-8,llm_chestpain,serious,LLM cache,Have you had any pain or discomfort in your chest?,3.7,False,amlodipine
-8,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,amlodipine
-8,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,amlodipine
-8,llm_gingivalhyperplasia,routine,LLM cache,Have you noticed any swelling or growth in your gums?,4.8,False,amlodipine
-9,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium or potassium level is low, or have you had confusion or severe weakness?",10.0,False,hydrochlorothiazide
+8,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,donepezil
+8,urinary_urgency,serious,rule catalog,"Have you had sudden strong urges to urinate, or leaked urine before reaching the bathroom?",9.1,False,donepezil
+9,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,acetaminophen
+9,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,sertraline
+9,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,sertraline;hydrochlorothiazide
 9,gout,serious,rule catalog,"Have you had sudden, severe joint pain and swelling that often starts in the big toe?",5.4,False,hydrochlorothiazide
+9,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,sertraline
+9,serotonin_syndrome,serious,rule catalog,"Have you had fever, heavy sweating, muscle twitching or jerking, and felt agitated, all at the same time?",9.1,False,sertraline
+9,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,sertraline
+9,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,sertraline
 9,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,hydrochlorothiazide
+9,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,sertraline
 9,increased_urination,routine,rule catalog,Have you been urinating more often than usual?,6.7,False,hydrochlorothiazide
+9,anxiety,routine,rule catalog,"Have you felt more nervous, restless, or on edge than usual?",3.7,False,sertraline
 9,muscle_cramps,routine,rule catalog,Have you had muscle cramps?,0.5,False,hydrochlorothiazide
-11,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
+10,dehydration,serious,rule catalog,"Have you felt very thirsty, dizzy when standing up, or noticed you're urinating much less than usual?",9.8,False,furosemide
+10,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,furosemide
+10,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,digoxin;carvedilol
+10,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, blood in your urine, or bleeding or large bruises that are hard to explain?",7.2,False,apixaban
+10,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,furosemide
+10,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,furosemide
+10,confusion_memory,serious,rule catalog,"Have you or your family noticed new confusion, memory problems, or trouble finding words?",10.9,False,digoxin
+10,vision_changes,serious,rule catalog,"Have you noticed changes in your vision, such as blurry vision or seeing yellow or green colors or halos?",9.2,False,digoxin
+10,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,digoxin;clarithromycin
+10,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,clarithromycin
+10,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,clarithromycin
+10,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,digoxin
+10,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,furosemide;carvedilol
+10,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,carvedilol
+10,increased_urination,routine,rule catalog,Have you been urinating more often than usual?,6.7,False,furosemide
+10,bruising,routine,rule catalog,Have you noticed you bruise more easily than before?,6.3,False,apixaban
+10,muscle_cramps,routine,rule catalog,Have you had muscle cramps?,0.5,False,furosemide
+11,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril;trimethoprim-sulfamethoxazole
 11,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
 11,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
-11,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,lisinopril
-11,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,lisinopril
-11,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
+11,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,metoprolol
+11,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, blood in your urine, or bleeding or large bruises that are hard to explain?",7.2,False,warfarin;trimethoprim-sulfamethoxazole
+11,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,trimethoprim-sulfamethoxazole
+11,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,metoprolol;lisinopril
+11,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,metoprolol;lisinopril
 11,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
-11,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-11,llm_chestpain,serious,LLM cache,Have you experienced any pain or discomfort in your chest?,7.2,False,lisinopril
-11,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,lisinopril
-11,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-11,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,lisinopril
-11,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
+11,bruising,routine,rule catalog,Have you noticed you bruise more easily than before?,6.3,False,warfarin
 12,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
 12,worsening_heart_failure,serious,rule catalog,"Have you had new or worse swelling in your legs or belly, shortness of breath, or sudden weight gain over a few days?",7.7,False,diltiazem
 12,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,simvastatin
@@ -255,61 +240,48 @@ case,key,tier,source,question,fk_grade,names_drug,triggering
 12,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
 12,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
 12,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,diltiazem
-12,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, or bleeding that won't stop?",2.9,False,aspirin
+12,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, blood in your urine, or bleeding or large bruises that are hard to explain?",7.2,False,aspirin
 12,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,simvastatin
+12,constipation,routine,rule catalog,"Have you had trouble having a bowel movement, or gone less often than usual?",7.6,False,diltiazem
 12,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,aspirin
-12,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,lisinopril
-12,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,simvastatin;diltiazem
+12,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,simvastatin
 12,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,diltiazem;lisinopril
 12,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
 12,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
 12,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,diltiazem
-12,flushing,routine,rule catalog,Have you had sudden warmth or redness in your face or neck?,2.9,False,diltiazem
 12,muscle_joint_pain,routine,rule catalog,Have you had muscle aches or joint pain?,2.3,False,simvastatin
 12,bruising,routine,rule catalog,Have you noticed you bruise more easily than before?,6.3,False,aspirin
-12,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-12,llm_chestpain,serious,LLM cache,Have you experienced any pain or discomfort in your chest?,7.2,False,lisinopril
-12,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,lisinopril
-12,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-12,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,lisinopril
-12,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-13,hypoglycemia,serious,rule catalog,"Have you recently experienced shakiness, sweating, or feeling lightheaded?",14.1,False,metformin;glipizide
+13,hypoglycemia,serious,rule catalog,"Have you recently experienced shakiness, sweating, or feeling lightheaded?",14.1,False,glipizide
 13,lactic_acidosis,serious,rule catalog,"Have you had sudden, severe tiredness along with muscle pain, trouble breathing, or an upset stomach that came on quickly?",10.5,False,metformin
 13,vitamin_b12_deficiency,serious,rule catalog,"Has a doctor or blood test told you that your vitamin B12 level is low, or have you felt numbness/tingling in your hands or feet?",9.1,False,metformin
 13,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
 13,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,atorvastatin
 13,myopathy,serious,rule catalog,"Have you had new muscle pain, soreness, or weakness in your arms or legs that you haven't had before?",7.3,False,atorvastatin
 13,rhabdomyolysis,serious,rule catalog,Have you had severe muscle pain or weakness along with dark or tea-colored urine?,7.6,False,atorvastatin
-13,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril;atorvastatin
+13,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
 13,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
 13,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,metformin;glipizide;atorvastatin
-13,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,metformin;atorvastatin
+13,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,metformin
 13,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,metformin
-13,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,metformin;lisinopril;atorvastatin
+13,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,metformin
 13,weight_gain,routine,rule catalog,Have you gained weight without trying to?,2.3,False,glipizide
 13,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,atorvastatin
-13,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,metformin;lisinopril;atorvastatin
-13,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,metformin;lisinopril
+13,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,lisinopril
+13,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
 13,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
 13,muscle_joint_pain,routine,rule catalog,Have you had muscle aches or joint pain?,2.3,False,atorvastatin
-13,palpitations,serious,rule catalog,"Have you noticed your heart pounding, fluttering, or racing?",7.6,False,metformin
-13,llm_abdominalpain,serious,LLM cache,Have you had any stomach pain that doesn't go away?,3.7,False,metformin;atorvastatin
-13,llm_acidosis,serious,LLM cache,Have you felt very tired or confused lately?,8.2,False,metformin
-13,llm_anaemiamegaloblastic,serious,LLM cache,Have you felt unusually weak or tired?,5.7,False,metformin
-13,llm_chestpain,serious,LLM cache,Have you had any pain or discomfort in your chest?,3.7,False,metformin;lisinopril;atorvastatin
-13,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-13,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,lisinopril;atorvastatin
-13,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-13,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,lisinopril;atorvastatin
-13,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-13,llm_anaphylacticshock,serious,LLM cache,"Have you had a severe allergic reaction, like trouble breathing or swelling?",7.8,False,atorvastatin
-13,llm_musculoskeletaldiscomfort,routine,LLM cache,Have you felt any aches or pains in your muscles or joints?,3.8,False,atorvastatin
+14,vitamin_b12_deficiency,serious,rule catalog,"Has a doctor or blood test told you that your vitamin B12 level is low, or have you felt numbness/tingling in your hands or feet?",9.1,False,omeprazole
+14,bone_loss,serious,rule catalog,Has a doctor told you that you have weak bones (osteoporosis) or have you broken a bone without a serious injury?,10.6,False,omeprazole
+14,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,omeprazole
+14,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,omeprazole
+14,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,alendronate
+14,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,omeprazole
+14,muscle_joint_pain,routine,rule catalog,Have you had muscle aches or joint pain?,2.3,False,alendronate
 15,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
 15,overdose_heart_symptoms,serious,rule catalog,Have you had chest pain or felt your heart racing or pounding?,2.9,False,levothyroxine
 15,bone_loss,serious,rule catalog,Has a doctor told you that you have weak bones (osteoporosis) or have you broken a bone without a serious injury?,10.6,False,levothyroxine
 15,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
 15,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
-15,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,lisinopril
 15,weight_loss,routine,rule catalog,Have you lost weight without trying to?,0.6,False,levothyroxine
 15,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,lisinopril
 15,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
@@ -317,71 +289,93 @@ case,key,tier,source,question,fk_grade,names_drug,triggering
 15,palpitations,routine,rule catalog,"Have you noticed your heart pounding, fluttering, or racing?",7.6,False,levothyroxine
 15,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,levothyroxine
 15,tremors,routine,rule catalog,Have you noticed shaking in your hands that you can't control?,4.8,False,levothyroxine
-15,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-15,llm_chestpain,serious,LLM cache,Have you experienced any pain or discomfort in your chest?,7.2,False,lisinopril
-15,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,lisinopril
-15,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-15,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,lisinopril
-15,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-16,hypoglycemia,serious,rule catalog,"Have you recently experienced shakiness, sweating, or feeling lightheaded?",14.1,False,metformin
 16,lactic_acidosis,serious,rule catalog,"Have you had sudden, severe tiredness along with muscle pain, trouble breathing, or an upset stomach that came on quickly?",10.5,False,metformin
 16,vitamin_b12_deficiency,serious,rule catalog,"Has a doctor or blood test told you that your vitamin B12 level is low, or have you felt numbness/tingling in your hands or feet?",9.1,False,metformin
 16,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,lisinopril
+16,bone_loss,serious,rule catalog,Has a doctor told you that you have weak bones (osteoporosis) or have you broken a bone without a serious injury?,10.6,False,prednisone
 16,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,lisinopril
 16,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,lisinopril
+16,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,prednisone
+16,hyperglycemia,serious,rule catalog,"Have your blood sugar readings been much higher than usual, or have you been very thirsty and urinating a lot?",9.3,False,prednisone
+16,tendon_injury,serious,rule catalog,"Have you had sudden pain, swelling, or a snapping feeling at the back of your ankle or in another joint?",8.1,False,prednisone
 16,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,metformin
 16,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,metformin
+16,constipation,routine,rule catalog,"Have you had trouble having a bowel movement, or gone less often than usual?",7.6,False,tiotropium
 16,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,metformin
-16,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,metformin;lisinopril
-16,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,metformin;lisinopril
-16,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,metformin;lisinopril
+16,decreased_appetite,routine,rule catalog,Have you felt hungry much less than usual?,2.3,False,metformin
+16,weight_gain,routine,rule catalog,Have you gained weight without trying to?,2.3,False,prednisone
+16,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,lisinopril
+16,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,lisinopril
 16,dry_cough,routine,rule catalog,Have you had a dry cough that won't go away?,1.3,False,lisinopril
-16,palpitations,serious,rule catalog,"Have you noticed your heart pounding, fluttering, or racing?",7.6,False,metformin
-16,llm_abdominalpain,serious,LLM cache,Have you had any stomach pain that doesn't go away?,3.7,False,metformin
-16,llm_acidosis,serious,LLM cache,Have you felt very tired or confused lately?,8.2,False,metformin
-16,llm_anaemiamegaloblastic,serious,LLM cache,Have you felt unusually weak or tired?,5.7,False,metformin
-16,llm_chestpain,serious,LLM cache,Have you had any pain or discomfort in your chest?,3.7,False,metformin;lisinopril
-16,llm_cough,routine,LLM cache,Have you had a persistent cough?,2.5,False,lisinopril
-16,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,lisinopril
-16,llm_anuria,serious,LLM cache,Have you noticed that you are not urinating at all?,6.0,False,lisinopril
-16,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,lisinopril
-16,llm_gastrointestinalpain,routine,LLM cache,Have you had any stomach or abdominal pain?,6.7,False,lisinopril
-17,worsening_heart_failure,serious,rule catalog,"Have you had new or worse swelling in your legs or belly, shortness of breath, or sudden weight gain over a few days?",7.7,False,amlodipine
-17,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,amlodipine
-17,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,amlodipine
+16,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,prednisone
+16,anxiety,routine,rule catalog,"Have you felt more nervous, restless, or on edge than usual?",3.7,False,prednisone
+16,dry_mouth,routine,rule catalog,Has your mouth felt unusually dry?,4.4,False,tiotropium
+17,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,acetaminophen
+17,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,sertraline
+17,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,sertraline
+17,severe_sedation,serious,rule catalog,"Have you felt so drowsy that it affected your breathing, or had trouble waking up?",6.8,False,tramadol
+17,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,sertraline;tramadol
+17,serotonin_syndrome,serious,rule catalog,"Have you had fever, heavy sweating, muscle twitching or jerking, and felt agitated, all at the same time?",9.1,False,sertraline;tramadol
+17,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,sertraline;tramadol
+17,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,sertraline
+17,constipation,routine,rule catalog,"Have you had trouble having a bowel movement, or gone less often than usual?",7.6,False,tramadol
 17,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,amlodipine
-17,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,amlodipine
-17,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,amlodipine
+17,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,amlodipine;tramadol
 17,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,amlodipine
 17,flushing,routine,rule catalog,Have you had sudden warmth or redness in your face or neck?,2.9,False,amlodipine
-17,llm_abdominalpain,routine,LLM cache,Have you had any stomach pain?,2.5,False,amlodipine
-17,llm_swelling,routine,LLM cache,Have you noticed any swelling in your legs or feet?,4.8,False,amlodipine
-17,llm_chestpain,serious,LLM cache,Have you had any pain or discomfort in your chest?,3.7,False,amlodipine
-17,llm_arrhythmia,serious,LLM cache,Have you felt your heart beating irregularly or too fast?,6.0,False,amlodipine
-17,llm_dyspnoea,serious,LLM cache,Have you had trouble breathing or shortness of breath?,3.7,False,amlodipine
-17,llm_gingivalhyperplasia,routine,LLM cache,Have you noticed any swelling or growth in your gums?,4.8,False,amlodipine
+17,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,sertraline
+17,anxiety,routine,rule catalog,"Have you felt more nervous, restless, or on edge than usual?",3.7,False,sertraline
+17,drowsiness,routine,rule catalog,Have you felt unusually sleepy or drowsy during the day?,7.2,False,tramadol
 18,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,gabapentin
-18,severe_sedation,serious,rule catalog,"Have you felt so drowsy that it affected your breathing, or had trouble waking up?",6.8,False,gabapentin
-18,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,gabapentin
+18,severe_sedation,serious,rule catalog,"Have you felt so drowsy that it affected your breathing, or had trouble waking up?",6.8,False,oxycodone;gabapentin;lorazepam
+18,falls_unsteadiness,serious,rule catalog,"Have you fallen, almost fallen, or felt unsteady when walking?",7.2,False,oxycodone;gabapentin;lorazepam;tamsulosin
+18,confusion_memory,serious,rule catalog,"Have you or your family noticed new confusion, memory problems, or trouble finding words?",10.9,False,oxycodone;lorazepam
+18,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,oxycodone
+18,constipation,routine,rule catalog,"Have you had trouble having a bowel movement, or gone less often than usual?",7.6,False,oxycodone
+18,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,oxycodone;gabapentin;lorazepam;tamsulosin
 18,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,gabapentin
-18,drowsiness,routine,rule catalog,Have you felt unusually sleepy or drowsy during the day?,7.2,False,gabapentin
-19,angioedema,serious,rule catalog,"Have you had sudden swelling of your face, lips, tongue, or throat, or trouble swallowing or breathing?",7.0,False,losartan
-19,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium or potassium level is low, or have you had confusion or severe weakness?",10.0,False,hydrochlorothiazide
+18,drowsiness,routine,rule catalog,Have you felt unusually sleepy or drowsy during the day?,7.2,False,oxycodone;gabapentin;lorazepam
+19,hyperkalemia,serious,rule catalog,Has a doctor or blood test told you that your potassium level is high?,5.0,False,losartan;ibuprofen
+19,worsening_heart_failure,serious,rule catalog,"Have you had new or worse swelling in your legs or belly, shortness of breath, or sudden weight gain over a few days?",7.7,False,ibuprofen
+19,kidney_function_changes,serious,rule catalog,Has a doctor or blood test told you there has been a change in how well your kidneys are working?,5.8,False,losartan;ibuprofen
+19,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, blood in your urine, or bleeding or large bruises that are hard to explain?",7.2,False,ibuprofen
+19,electrolyte_imbalance,serious,rule catalog,"Has a doctor or blood test told you that your sodium, potassium, or magnesium level is low, or have you had new confusion, muscle cramps, or severe weakness?",12.2,False,hydrochlorothiazide
 19,gout,serious,rule catalog,"Have you had sudden, severe joint pain and swelling that often starts in the big toe?",5.4,False,hydrochlorothiazide
+19,stomach_discomfort,routine,rule catalog,"Have you had an upset stomach, bloating, or extra gas?",4.8,False,ibuprofen
 19,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,losartan;hydrochlorothiazide
 19,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,losartan
-19,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,losartan
+19,swelling,routine,rule catalog,"Have you noticed swelling in your legs, ankles, or feet?",4.8,False,ibuprofen
 19,increased_urination,routine,rule catalog,Have you been urinating more often than usual?,6.7,False,hydrochlorothiazide
-19,anxiety,routine,rule catalog,"Have you felt more nervous, restless, or on edge than usual?",3.7,False,losartan
 19,muscle_cramps,routine,rule catalog,Have you had muscle cramps?,0.5,False,hydrochlorothiazide
-19,llm_abdominalpain,routine,LLM cache,Have you had any stomach pain recently?,5.7,False,losartan
-19,llm_chestpain,serious,LLM cache,Have you experienced any pain or discomfort in your chest?,7.2,False,losartan
-19,llm_dyspnoea,serious,LLM cache,Have you had any trouble breathing or shortness of breath?,4.8,False,losartan
-19,llm_anaphylacticshock,serious,LLM cache,"Have you had any severe allergic reactions, like trouble breathing or swelling?",8.8,False,losartan
-19,llm_agranulocytosis,serious,LLM cache,Have you had any unusual infections or fevers?,8.2,False,losartan
+20,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,amiodarone
 20,overdose_heart_symptoms,serious,rule catalog,Have you had chest pain or felt your heart racing or pounding?,2.9,False,levothyroxine
 20,bone_loss,serious,rule catalog,Has a doctor told you that you have weak bones (osteoporosis) or have you broken a bone without a serious injury?,10.6,False,levothyroxine
+20,slow_heart_rate,serious,rule catalog,"Have you felt your heartbeat was unusually slow, or felt lightheaded or faint along with it?",7.6,False,amiodarone;metoprolol
+20,gi_bleeding,serious,rule catalog,"Have you had black or bloody stools, blood in your urine, or bleeding or large bruises that are hard to explain?",7.2,False,apixaban
+20,breathing_problems,serious,rule catalog,"Have you had new shortness of breath, or a cough that keeps getting worse?",3.4,False,amiodarone
+20,vision_changes,serious,rule catalog,"Have you noticed changes in your vision, such as blurry vision or seeing yellow or green colors or halos?",9.2,False,amiodarone
+20,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,amiodarone
 20,weight_loss,routine,rule catalog,Have you lost weight without trying to?,0.6,False,levothyroxine
+20,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,metoprolol
+20,fatigue,routine,rule catalog,Have you felt unusually tired or worn out?,5.2,False,metoprolol
 20,palpitations,routine,rule catalog,"Have you noticed your heart pounding, fluttering, or racing?",7.6,False,levothyroxine
 20,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,levothyroxine
-20,tremors,routine,rule catalog,Have you noticed shaking in your hands that you can't control?,4.8,False,levothyroxine
+20,tremors,routine,rule catalog,Have you noticed shaking in your hands that you can't control?,4.8,False,amiodarone;levothyroxine
+20,bruising,routine,rule catalog,Have you noticed you bruise more easily than before?,6.3,False,apixaban
+21,liver_injury,serious,rule catalog,"Has a doctor or blood test told you something is wrong with your liver, or have you had yellowing of your skin or eyes, dark urine, or ongoing belly pain?",11.5,False,nitrofurantoin
+21,breathing_problems,serious,rule catalog,"Have you had new shortness of breath, or a cough that keeps getting worse?",3.4,False,nitrofurantoin
+21,nerve_damage,serious,rule catalog,"Have you had numbness, tingling, or burning in your hands or feet?",3.8,False,nitrofurantoin
+21,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,nitrofurantoin
+21,headache,routine,rule catalog,Have you had headaches more often than usual?,5.2,False,nitrofurantoin
+22,bone_loss,serious,rule catalog,Has a doctor told you that you have weak bones (osteoporosis) or have you broken a bone without a serious injury?,10.6,False,prednisone
+22,mood_changes,serious,rule catalog,"Have you had serious changes in your mood, or thoughts of harming yourself?",4.9,False,prednisone
+22,confusion_memory,serious,rule catalog,"Have you or your family noticed new confusion, memory problems, or trouble finding words?",10.9,False,ciprofloxacin
+22,hyperglycemia,serious,rule catalog,"Have your blood sugar readings been much higher than usual, or have you been very thirsty and urinating a lot?",9.3,False,prednisone
+22,tendon_injury,serious,rule catalog,"Have you had sudden pain, swelling, or a snapping feeling at the back of your ankle or in another joint?",8.1,False,prednisone;ciprofloxacin
+22,nerve_damage,serious,rule catalog,"Have you had numbness, tingling, or burning in your hands or feet?",3.8,False,ciprofloxacin
+22,nausea_vomiting,routine,rule catalog,Have you felt sick to your stomach or thrown up?,1.3,False,ciprofloxacin
+22,diarrhea,routine,rule catalog,Have you had loose or watery stools more often than usual?,4.8,False,ciprofloxacin
+22,weight_gain,routine,rule catalog,Have you gained weight without trying to?,2.3,False,prednisone
+22,dizziness,routine,rule catalog,Have you felt dizzy or unsteady on your feet?,3.7,False,ciprofloxacin
+22,insomnia,routine,rule catalog,Have you had trouble falling or staying asleep?,3.8,False,prednisone
+22,anxiety,routine,rule catalog,"Have you felt more nervous, restless, or on edge than usual?",3.7,False,prednisone

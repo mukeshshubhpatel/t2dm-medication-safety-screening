@@ -1,6 +1,7 @@
 """
 Module 5: Streamlit Patient Onboarding Interface
-Run with: streamlit run 5_patient_interface.py
+Legacy prototype, superseded by Patient_survey_Sept26.py.
+Run from the project folder: streamlit run legacy/5_patient_interface.py
 """
 
 from __future__ import annotations
@@ -13,13 +14,17 @@ import re
 import xml.etree.ElementTree as ET
 import zipfile
 
+import sys
+
 import streamlit as st
 
-from healthcare_ui import inject_theme
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # legacy/healthcare_ui.py
+from healthcare_ui import inject_theme  # noqa: E402
 
 
 XML_NS = {"a": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
-APP_DIR = Path(__file__).resolve().parent
+APP_DIR = Path(__file__).resolve().parent  # legacy/: patient_responses_*.json are saved here
+ROOT = APP_DIR.parent                      # project root: EHR workbook
 
 
 st.set_page_config(page_title="T2DM Patient Portal", page_icon="🩺", layout="wide")
@@ -235,7 +240,7 @@ def reset_ehr_prefill_state():
 
 @st.cache_data(show_spinner=False)
 def load_patient_ehr_index(workbook_mtime: float | None = None):
-    workbook_path = APP_DIR / "EHR_Diabetic_Patients_MultiMed.xlsx"
+    workbook_path = ROOT / "EHR_Diabetic_Patients_MultiMed.xlsx"
     if not workbook_path.exists():
         return {}
 
@@ -939,7 +944,7 @@ def main():
     inject_portal_styles()
     render_banner()
 
-    workbook_path = APP_DIR / "EHR_Diabetic_Patients_MultiMed.xlsx"
+    workbook_path = ROOT / "EHR_Diabetic_Patients_MultiMed.xlsx"
     ehr_index = load_patient_ehr_index(workbook_path.stat().st_mtime if workbook_path.exists() else None)
     if "form_date_input" not in st.session_state:
         st.session_state["form_date_input"] = datetime.now().strftime("%m/%d/%Y")

@@ -19,8 +19,7 @@ import ui_theme as ui
 
 from med_card import find_patients_by_name
 from survey_engine import GENERIC_SERIOUS_FOLLOWUPS, generate_survey_modules, select_survey
-
-APP_DIR = Path(__file__).resolve().parent
+from survey_review import RESPONSES_DIR
 
 st.set_page_config(page_title="Symptom Check-In · MedSafe T2DM", page_icon="🩺", layout="centered",
                    initial_sidebar_state="collapsed")
@@ -55,7 +54,8 @@ def _save_response(patient: dict, modules: list[dict], extra_notes: str, last_vi
         "modules": modules,
     }
     fname = f"ade_survey_{patient['patient_id']}_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json"
-    path = APP_DIR / fname
+    RESPONSES_DIR.mkdir(exist_ok=True)
+    path = RESPONSES_DIR / fname
     path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     return path
 

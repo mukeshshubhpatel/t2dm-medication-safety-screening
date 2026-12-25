@@ -1,6 +1,7 @@
 """
 Module 6: Clinician Dashboard with RAG Analysis
-Run with: streamlit run 6_Clinical_dashboard.py
+Legacy prototype, superseded by Clinical_portal_Sept26.py.
+Run from the project folder: streamlit run legacy/6_Clinical_dashboard.py
 """
 
 from __future__ import annotations
@@ -19,10 +20,13 @@ import plotly.graph_objects as go
 import requests
 import streamlit as st
 
-import healthcare_ui as ui
+# healthcare_ui.py sits next to this file; shared modules (ade_utils, clinical_logic,
+# rag_engine) live in the project root.
+_LEGACY_DIR = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, _LEGACY_DIR)
+sys.path.insert(0, os.path.dirname(_LEGACY_DIR))
 
-
-sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+import healthcare_ui as ui  # noqa: E402
 
 T2DMRAGEngine = None
 _import_error = None
@@ -33,7 +37,7 @@ except Exception as e1:
     try:
         import importlib.util
 
-        rag_path = Path(__file__).with_name("4_rag_engine.py")
+        rag_path = Path(__file__).resolve().parent.parent / "4_rag_engine.py"
         if rag_path.exists():
             spec = importlib.util.spec_from_file_location("rag_engine_fallback", rag_path)
             if spec and spec.loader:
@@ -61,7 +65,25 @@ def get_effective_medications(patient_data):
 
 
 # Single source of truth for drug-class ADE rules (was a diverging 8-rule copy).
-from ade_utils import ADVERSE_EFFECT_RULES  # noqa: E402
+from ade_utils import (  # noqa: E402
+    ADE_CRITICAL_TERMS,
+    ADE_DISPLAY_LIMIT,
+    ADE_HIGH_TERMS,
+    ADE_MODERATE_TERMS,
+    ADE_SEVERITY_RANK,
+    ADVERSE_EFFECT_RULES,
+    SIDER_ALL_SE_COLUMNS,
+    SIDER_FILE_PATTERNS,
+    SIDER_FREQ_COLUMNS,
+    SIDER_SOURCE_ROOTS,
+)
+
+# RxNav endpoints and interaction ranking used by this dashboard (lost in an earlier refactor).
+RXNORM_BASE = "https://rxnav.nlm.nih.gov/REST"
+RXCLASS_BASE = "https://rxnav.nlm.nih.gov/REST/rxclass"
+RXNAV_INTERACTION_BASE = "https://rxnav.nlm.nih.gov/REST/interaction"
+API_TIMEOUT = 12
+INTERACTION_SEVERITY_RANK = {"Monitor": 1, "Moderate": 2, "Major": 3}
 
 
 from clinical_logic import INTERACTION_RULES  # noqa: E402  (single source of truth)
@@ -974,7 +996,7 @@ def init_rag_engine():
         st.error("Failed to import T2DMRAGEngine from rag engine module.")
         if _import_error:
             st.caption(f"Import error: {_import_error}")
-        st.info("Make sure rag_engine.py or 4_rag_engine.py exists and defines T2DMRAGEngine.")
+        st.info("Make sure rag_engine.py exists and defines T2DMRAGEngine.")
         return None
 
     try:
