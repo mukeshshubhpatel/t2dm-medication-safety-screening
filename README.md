@@ -90,15 +90,22 @@ The Evidence analysis tab searches a Pinecone index (`PINECONE_INDEX_NAME`, name
 sections and journal articles. The index embeds text itself with `llama-text-embed-v2`, so
 documents and questions are always embedded by the same model and no embedding key is needed.
 
-To add documents or rebuild it, put the PDFs (or .txt files) in one folder and run:
+To add documents, put the PDFs (or .txt files) in one folder and run:
 
 ```
 python 2_build_knowledge_base.py "C:/path/to/folder"            # dry run: lists chunks, sends nothing
-python 2_build_knowledge_base.py "C:/path/to/folder" --upload   # writes to Pinecone
+python 2_build_knowledge_base.py "C:/path/to/folder" --upload   # writes new or changed documents
+python 2_build_knowledge_base.py --delete "file name.pdf"       # removes one document
 ```
 
-It splits each file into ~1,000-character chunks with 150 characters of overlap, indexes
-identical files once, and replaces a file's old chunks when it is uploaded again.
+Each document is split into ~1,000-character chunks with 150 characters of overlap.
+
+**No duplicates.** Every chunk stores `doc_hash`, a fingerprint of its document's text.
+Before writing, the script checks the index for that fingerprint: a copy under another
+name (`x (1).pdf`, a re-download, a renamed file) is skipped, an unchanged document is
+skipped, and a changed document replaces its old chunks. Copies inside the same folder are
+also indexed once.
+
 `1_download_documents.py` fetches some public guideline documents into `documents/`.
 
 ## Configuration
